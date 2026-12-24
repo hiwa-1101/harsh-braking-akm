@@ -1,0 +1,754 @@
+{
+ "freeze": "v2",
+ "time": "2026-12-24 01:52:06 +0300",
+ "n_files": 149,
+ "freeze_v1_sha256": "fdba233bbb5c99d2267c2b33309fbd7cc31d7eb0d7f67802cb06dca263ad3ff8",
+ "note": "phase 4 (4a LightGBM, 4b GNN prior, 4b-2 intervals, 4c interaction v1-v3, exploratory crash CV) and H4d; all code",
+ "files": [
+  {
+   "path": "results\\phase4\\4a2_atlanta_brake_A_grid.csv",
+   "bytes": 1034,
+   "sha256": "e7f117d96eb92361a88a3e6698d5066bcfdc2d373e5a9747eeacff6eb6464108"
+  },
+  {
+   "path": "results\\phase4\\4a2_atlanta_brake_A_heldout_predictions.csv.gz",
+   "bytes": 2358535,
+   "sha256": "4a676ee98edf629e90a1facb1e0d3ba79c08dca81979f67770528049f24f11d7"
+  },
+  {
+   "path": "results\\phase4\\4a2_atlanta_brake_A_summary.csv",
+   "bytes": 499,
+   "sha256": "df4c1f081645235eb9ca45eb5784c927e2f0e942cb2ed9af5ce90f40af8bc00a"
+  },
+  {
+   "path": "results\\phase4\\4a2_atlanta_brake_B_grid.csv",
+   "bytes": 1036,
+   "sha256": "5eb65f030567cbc3c6aee0f25ee910235d31ef724687c1dbc0c621c6fa661ad8"
+  },
+  {
+   "path": "results\\phase4\\4a2_atlanta_brake_B_heldout_predictions.csv.gz",
+   "bytes": 2358180,
+   "sha256": "70ac603286fa6e27f74865a45f8123a8c8165f664ed5be18d8c8a9a71b25eb20"
+  },
+  {
+   "path": "results\\phase4\\4a2_atlanta_brake_B_summary.csv",
+   "bytes": 493,
+   "sha256": "c533c5649c8a3045db45a6af88c1b25622ec6b8dc9112ba9bce338c3d6950a53"
+  },
+  {
+   "path": "results\\phase4\\4a2_memphis_brake_A_grid.csv",
+   "bytes": 1041,
+   "sha256": "62b9d4193d315b851209d2bb748931f40cdb175ac09f6d0faa9bbb349e73622f"
+  },
+  {
+   "path": "results\\phase4\\4a2_memphis_brake_A_heldout_predictions.csv.gz",
+   "bytes": 1658209,
+   "sha256": "7aa7959fb8fa59462dcbd2d27f5774d5ef5eb9f70cccb07d522b82f2a625c559"
+  },
+  {
+   "path": "results\\phase4\\4a2_memphis_brake_A_summary.csv",
+   "bytes": 498,
+   "sha256": "e2ac094b8dd80e55e065fbf6f9b7df1b5e0f75fa9411ebcf25906926f52a3b14"
+  },
+  {
+   "path": "results\\phase4\\4a2_memphis_brake_B_grid.csv",
+   "bytes": 1039,
+   "sha256": "f481ab54e66fb749e318e2053a22899ff7cbb4e0c8d9f0f96405742161bfd408"
+  },
+  {
+   "path": "results\\phase4\\4a2_memphis_brake_B_heldout_predictions.csv.gz",
+   "bytes": 1659007,
+   "sha256": "5957bddf7e180552538e2b80d75a616fea961a36f307cf4b93a6da6b80334a4e"
+  },
+  {
+   "path": "results\\phase4\\4a2_memphis_brake_B_summary.csv",
+   "bytes": 497,
+   "sha256": "631c8f73c29dece807cb16a8bd257d172be9ad9430be0317ccf2ba5c1f0e5c9d"
+  },
+  {
+   "path": "results\\phase4\\4a2_philadelphia_brake_A_grid.csv",
+   "bytes": 1113,
+   "sha256": "8745ea1a83efbf4d30fc369d8be8afaf6004b330052ae7f8802b19374f5fe6ca"
+  },
+  {
+   "path": "results\\phase4\\4a2_philadelphia_brake_A_heldout_predictions.csv.gz",
+   "bytes": 2227560,
+   "sha256": "ba3fdb41b99c53dd9cb61e25a4ae9e86a3f5ab4e49eac0180fa64de836a7d141"
+  },
+  {
+   "path": "results\\phase4\\4a2_philadelphia_brake_A_summary.csv",
+   "bytes": 515,
+   "sha256": "8594845e393f5b636fcfd50c0d28be5bb892d4a82bd8f207a7365238586beec9"
+  },
+  {
+   "path": "results\\phase4\\4a2_philadelphia_brake_B_grid.csv",
+   "bytes": 1117,
+   "sha256": "5c2b6bfc3c02832374f26c0bc417f140979facedb80e3a754361ee823a25f1e8"
+  },
+  {
+   "path": "results\\phase4\\4a2_philadelphia_brake_B_heldout_predictions.csv.gz",
+   "bytes": 2228611,
+   "sha256": "75a93d2fca040ccb4115a3068f086f7508803bbc68f3d77f2eebd17f96cd13e4"
+  },
+  {
+   "path": "results\\phase4\\4a2_philadelphia_brake_B_summary.csv",
+   "bytes": 516,
+   "sha256": "9611eead2f9bb46bd9277580a38e49b871027cc5b351d2d2e23c0df3120fd906"
+  },
+  {
+   "path": "results\\phase4\\4a_atlanta_brake_A_grid.csv",
+   "bytes": 1435,
+   "sha256": "8227daa199b5d3d3b8abeb3442c538dbe3e2e5976cb0e40d6fe6cb0120d70840"
+  },
+  {
+   "path": "results\\phase4\\4a_atlanta_brake_A_importance.csv",
+   "bytes": 1667,
+   "sha256": "c22671e23090e282310cf05d7b4fefd331af9f2c947adb20f4b2614789125600"
+  },
+  {
+   "path": "results\\phase4\\4a_atlanta_brake_B_grid.csv",
+   "bytes": 1443,
+   "sha256": "41781ca23318c784002d6c071e56dc41422e1c590719b16fcbf563f2d00e1ef5"
+  },
+  {
+   "path": "results\\phase4\\4a_atlanta_brake_B_importance.csv",
+   "bytes": 1663,
+   "sha256": "c28fddd02cfc533928ab06e16118d83df2bc734c2f8d4abe8928b3fd80f6d246"
+  },
+  {
+   "path": "results\\phase4\\4a_memphis_brake_A_grid.csv",
+   "bytes": 1440,
+   "sha256": "2bb09f719c43f2106588e43b4e2af3e70d45deb0986b7d5c0ccc92bf3960c7f0"
+  },
+  {
+   "path": "results\\phase4\\4a_memphis_brake_A_importance.csv",
+   "bytes": 1630,
+   "sha256": "6828aea318d815f0659df15d1ac981336b52185185792bfd6b31edd8296866a6"
+  },
+  {
+   "path": "results\\phase4\\4a_memphis_brake_B_grid.csv",
+   "bytes": 1443,
+   "sha256": "6b6ad39bc5d622c837726c695857ba3625d084a01c0183aef63793e795749615"
+  },
+  {
+   "path": "results\\phase4\\4a_memphis_brake_B_importance.csv",
+   "bytes": 1629,
+   "sha256": "e809b048f5ab85fbd7adebad58284ceafadd5e239f911c760ea833f18c289e9d"
+  },
+  {
+   "path": "results\\phase4\\4a_philadelphia_brake_A_grid.csv",
+   "bytes": 1570,
+   "sha256": "ae25936bffb810a52c29ddc919606add6fbbe1b2f7b1506f6d0994cceea3a7c8"
+  },
+  {
+   "path": "results\\phase4\\4a_philadelphia_brake_A_importance.csv",
+   "bytes": 1652,
+   "sha256": "08418caff0765f3d8109d953393da4fa477d26728f06d31d6eede86ce637e2eb"
+  },
+  {
+   "path": "results\\phase4\\4a_philadelphia_brake_B_grid.csv",
+   "bytes": 1564,
+   "sha256": "b18c850f39348ec212accb44863ee938dfe6e0dde51c7f0a25268c1c3bbcff41"
+  },
+  {
+   "path": "results\\phase4\\4a_philadelphia_brake_B_importance.csv",
+   "bytes": 1665,
+   "sha256": "5512a971f638f5457245b79124c098a263881ee7dcaf72af8346140a6549e41f"
+  },
+  {
+   "path": "results\\phase4\\4b2_atlanta_brake_A_ci.csv",
+   "bytes": 339,
+   "sha256": "70258e58b1077965ecd50d95a2ffe8f6bc5eecdb462ca3b21fbbf89281b86c61"
+  },
+  {
+   "path": "results\\phase4\\4b2_atlanta_brake_A_heldout_predictions.csv.gz",
+   "bytes": 2355623,
+   "sha256": "9f0771a74de64798f2dabac2f1f8efcb804e2b36fca4e133c8c7efd8e21200f3"
+  },
+  {
+   "path": "results\\phase4\\4b2_atlanta_brake_B_ci.csv",
+   "bytes": 339,
+   "sha256": "bd7e2c0fe82d3c1afdafef8e579b6f71ef01a302487f0028683bb5f11f77877b"
+  },
+  {
+   "path": "results\\phase4\\4b2_atlanta_brake_B_heldout_predictions.csv.gz",
+   "bytes": 2354441,
+   "sha256": "0d3fa8db25f2a16c0f0f3b47a83f6319872d098aa261be983816c421318aec3f"
+  },
+  {
+   "path": "results\\phase4\\4b2_memphis_brake_A_ci.csv",
+   "bytes": 340,
+   "sha256": "8f1d59d4e6ee25a9fd1c82a06cf49b98e5a0a35080a7ab557e826bd20730422d"
+  },
+  {
+   "path": "results\\phase4\\4b2_memphis_brake_A_heldout_predictions.csv.gz",
+   "bytes": 1657067,
+   "sha256": "fb7ed4133c31cd593c8721fc73e50862f8c2f19aee1d8f9200ad78ae7169d62c"
+  },
+  {
+   "path": "results\\phase4\\4b2_memphis_brake_B_ci.csv",
+   "bytes": 338,
+   "sha256": "28f4bdb08923bfdf1ce14d7f8eea97dc07e7150ec3ec5515c0d33db75f3d13a5"
+  },
+  {
+   "path": "results\\phase4\\4b2_memphis_brake_B_heldout_predictions.csv.gz",
+   "bytes": 1657387,
+   "sha256": "32391c0dfc7ba9a2b90345a57d049640b1658f815e20b6c1f29b77b00c2962b2"
+  },
+  {
+   "path": "results\\phase4\\4b2_philadelphia_brake_A_ci.csv",
+   "bytes": 347,
+   "sha256": "558e7ef6fd43d95a52720b2e05685231b3dda857b10e0a2f936e43d5566011aa"
+  },
+  {
+   "path": "results\\phase4\\4b2_philadelphia_brake_A_heldout_predictions.csv.gz",
+   "bytes": 2220272,
+   "sha256": "10881aeb82643eeb5b50e5e5ef68eb764314378ccf1f83c20f686bc131cdd590"
+  },
+  {
+   "path": "results\\phase4\\4b2_philadelphia_brake_B_ci.csv",
+   "bytes": 351,
+   "sha256": "115063bdd883b7d8da558cae485e478085a21e14d2b8d248fa4211a25524649d"
+  },
+  {
+   "path": "results\\phase4\\4b2_philadelphia_brake_B_heldout_predictions.csv.gz",
+   "bytes": 2221300,
+   "sha256": "267a497bc20584d209c27b640bbcca0615d38214bd75b4b0e29d180cd2c2f581"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_A_heldout.csv",
+   "bytes": 290,
+   "sha256": "de9baaed4600fe90434552771d3b74edcaa924e04f5f0c16f122fd9bba43df07"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_A_segments.csv.gz",
+   "bytes": 2320413,
+   "sha256": "11f1320be22eb6552ed461baca06621aef0cdf336e7207e431b48a956fa7317d"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_A_selection.csv",
+   "bytes": 5404,
+   "sha256": "0943e27e20902183650014f0cfbe6cd8c0e6dacd8abd40662a0b65ac24205049"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_A_simulation.csv",
+   "bytes": 2455,
+   "sha256": "8821c5a30f987161d361f2cb09a2243adf34ef87175e9997e104ef6b85d7f257"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_B_heldout.csv",
+   "bytes": 291,
+   "sha256": "1f07e02656f1c721ef1428e1ef5d7eb61eb0cb82542312fa745f39f0eacb9d6e"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_B_segments.csv.gz",
+   "bytes": 2319532,
+   "sha256": "09dccebbdb93fcde081c870caea5960d1ed00ed55d6caa7832184c3e0a91a104"
+  },
+  {
+   "path": "results\\phase4\\4b_atlanta_brake_B_selection.csv",
+   "bytes": 5377,
+   "sha256": "c8512d3d1b1eaea608760951607d5aa3e53f6dcc8ced1876b19bccb67cfa9689"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_A_heldout.csv",
+   "bytes": 294,
+   "sha256": "3386c594787e076b4027af3b50bb12a06069ea7b91799f4675a53e63c23b7863"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_A_segments.csv.gz",
+   "bytes": 993024,
+   "sha256": "f72ff6945da26930ae636b4770cfd5a6e13b60e66632bfd66adc8ec629d5e228"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_A_selection.csv",
+   "bytes": 5368,
+   "sha256": "a396bae4e364c57bb12a29649b9f49728157897acb50046ce5106834c38eeed9"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_A_simulation.csv",
+   "bytes": 2435,
+   "sha256": "44502395747f1862cfa35fb0ef703afca40be181abf8f2c0d0f7575ae487c4d7"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_B_heldout.csv",
+   "bytes": 291,
+   "sha256": "6e87c82639c0b46a73f1774b262ad6a1f143a3cb5a985cef975375b5e49fce5b"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_B_segments.csv.gz",
+   "bytes": 993516,
+   "sha256": "e000131cbff5dd6d8a0a183822aaf072b0febc3afd91ff48afac8c047a5bd72e"
+  },
+  {
+   "path": "results\\phase4\\4b_memphis_brake_B_selection.csv",
+   "bytes": 5412,
+   "sha256": "8ac965e231688b65439232e3de639fa2b157455d67b66a118d349f99a2514a51"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_A_heldout.csv",
+   "bytes": 307,
+   "sha256": "c10ac7616bfb6499ec484135989b5b5e707ad67983b7d2e29a12beac08af60d4"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_A_segments.csv.gz",
+   "bytes": 1875008,
+   "sha256": "86950bb0f2f1ff92f60a1e888bd4e86639f6d57f204d9df3173fa616959779e5"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_A_selection.csv",
+   "bytes": 5372,
+   "sha256": "859c3ad31a55332e80a3e4f205cfccb7f3bba3719008a9ec858afb16fb0fd078"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_A_simulation.csv",
+   "bytes": 2556,
+   "sha256": "0874f9faad308c9f07d0c8a7a65ee6d1c5ca2d7247b98c8f46767129f5cce339"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_B_heldout.csv",
+   "bytes": 309,
+   "sha256": "ce1c697bf1f784e8a6d816fc5481e3098ab73a377089f20ec67e524cbeb06f9e"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_B_segments.csv.gz",
+   "bytes": 1875057,
+   "sha256": "c9d729fe72ba208424d81579081d9fb63cff994b89d3892a5adda08aca514413"
+  },
+  {
+   "path": "results\\phase4\\4b_philadelphia_brake_B_selection.csv",
+   "bytes": 5380,
+   "sha256": "83892f3ea2445e4f34400edb6b0211624fd96a41445ecde6764994049c6e14b1"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_brake_A_centring.csv",
+   "bytes": 301,
+   "sha256": "7359743d8aa1b878dc5d7f64c320d74f9bbd45c87297c3d970fd6a5dfd229fef"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_brake_A_heldout.csv",
+   "bytes": 315,
+   "sha256": "7f845cac4e1f7e7b068f9a7b684ac43d7553d693d61e829c255e46a4dec905fb"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_brake_A_selection.csv",
+   "bytes": 26153,
+   "sha256": "2d8e8bd64018acab0809fa3c7a7600c8d0a5d499013595bca0909bf6e2024e97"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_brake_B_centring.csv",
+   "bytes": 310,
+   "sha256": "27b0e6498707710710a266924efb62825f61a6702fe66b005164295ac1f19cae"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_brake_B_heldout.csv",
+   "bytes": 321,
+   "sha256": "4be9a6382bd397885af05ef6c6a6b82f06da9854a01cc96a9ce675dd52f9eec2"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_brake_B_selection.csv",
+   "bytes": 26149,
+   "sha256": "0b26619ad2c8fb27df6ee7e4d421f662e926824544f23679aa577dbbe7988d47"
+  },
+  {
+   "path": "results\\phase4\\4c_atlanta_controls.csv",
+   "bytes": 808,
+   "sha256": "3c61691150221520f8b87dd581751b2b7fdee68191aaedaf8276c0e4148a9dae"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_brake_A_centring.csv",
+   "bytes": 306,
+   "sha256": "2a79658b8bc0af3e45ac7599f53541333a945ce8c70c908ae1b27ace08a8d3eb"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_brake_A_heldout.csv",
+   "bytes": 311,
+   "sha256": "2a24d5f26a16a74103cb5bfe0f78e8b03e2c39ee6debc47bc57859ec9938e5df"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_brake_A_selection.csv",
+   "bytes": 26155,
+   "sha256": "92b9865317569630b31c29510a5b925e7a6d1ecb32c82d9af486e23eba2f90da"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_brake_B_centring.csv",
+   "bytes": 303,
+   "sha256": "4d91af1c66d67d41944a773fdcc5a0ed5ebe798c6c7744bb47a3d9349481e037"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_brake_B_heldout.csv",
+   "bytes": 310,
+   "sha256": "4e6017b26f96a38cba751aac10e002f07ff85ba36f92b718a091b97c2f421868"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_brake_B_selection.csv",
+   "bytes": 26514,
+   "sha256": "ffa292c608bb21e7d8e1a61b1bf5efdd6c48f0055baa91e65562ef0c2f036685"
+  },
+  {
+   "path": "results\\phase4\\4c_memphis_controls.csv",
+   "bytes": 798,
+   "sha256": "627edbe9c7f374c7b62e34ab7d98dd3c46410e01c1e09941a71702d48e198ce1"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_brake_A_centring.csv",
+   "bytes": 300,
+   "sha256": "b7d8739f2f466e33e1b68a7ba313997d1176d070928a12d50b832f6aaa2ad264"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_brake_A_heldout.csv",
+   "bytes": 328,
+   "sha256": "017d9865adb98cef78b3e8c53bb6c5cabe79c4f3b78dd6ce5c3a2a9ce771b76a"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_brake_A_selection.csv",
+   "bytes": 26170,
+   "sha256": "622885f3a49bed1f58c688f028927db54b35dbf61d02ddb3f1bcc0ce741660c1"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_brake_B_centring.csv",
+   "bytes": 303,
+   "sha256": "6ca8996f1f2936c0054b370788747f4375e5b6f940d0e43ebccc420ce4495eba"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_brake_B_heldout.csv",
+   "bytes": 332,
+   "sha256": "b5968f1170a07d724937d4732713b80efea5b164612e20e5bfa1559d27262035"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_brake_B_selection.csv",
+   "bytes": 26148,
+   "sha256": "709c19979f85e4a4c7d96719c4da17571182da1ebc48634868000e4a07330a9f"
+  },
+  {
+   "path": "results\\phase4\\4c_philadelphia_controls.csv",
+   "bytes": 823,
+   "sha256": "d051b2d87a4e02a3385f304ea51df5ed09bcdfc051adedf54298819e3a7ebfdd"
+  },
+  {
+   "path": "results\\phase4\\4x_crash_cv.csv",
+   "bytes": 1822,
+   "sha256": "51402d835c0c372c0fdbbc2446ef1598fffaea0b485d649d175e37d134947f49"
+  },
+  {
+   "path": "results\\phase4\\phase4a2_report_brake_A.txt",
+   "bytes": 2517,
+   "sha256": "2a7adfd67f38764b338b2b3f0a8ce41ceaa285d1afd7a79096bcb0981763d88f"
+  },
+  {
+   "path": "results\\phase4\\phase4a2_report_brake_B.txt",
+   "bytes": 2517,
+   "sha256": "f204928fad0290c6c7ce2bef7d80f45e394f9cd5b420faa1d5abc464c3fb498f"
+  },
+  {
+   "path": "results\\phase4\\phase4a_report_brake_A.txt",
+   "bytes": 1133,
+   "sha256": "47edfd96a85a3e725327e8ee4b4d8285c1567d63933eb3d81dfac8208e1ea104"
+  },
+  {
+   "path": "results\\phase4\\phase4a_report_brake_B.txt",
+   "bytes": 1216,
+   "sha256": "a7ddae1a52fb4a6b0327adefc04fa981a81b435998f07c884a9549a381a489ec"
+  },
+  {
+   "path": "results\\phase4\\phase4b2_report_brake_A.txt",
+   "bytes": 1287,
+   "sha256": "ef27467ea8685a978714e662e64adc32581ac88e1fa3d74e899c4a842ed120d6"
+  },
+  {
+   "path": "results\\phase4\\phase4b2_report_brake_B.txt",
+   "bytes": 1287,
+   "sha256": "ee35cf78c89a9f70f1f309b4cc03c5a9a6aed738d976e0f764a4f1eda0647026"
+  },
+  {
+   "path": "results\\phase4\\phase4b_decision.txt",
+   "bytes": 624,
+   "sha256": "88001b0af411ef41c8936af2beefec876ec781e2f94561bbeb0e8e9a04b3261e"
+  },
+  {
+   "path": "results\\phase4\\phase4b_report_brake_A.txt",
+   "bytes": 1135,
+   "sha256": "8965013cf8ee4beb4a507674136a369c880ab025984495b062f24019d02cf294"
+  },
+  {
+   "path": "results\\phase4\\phase4b_report_brake_B.txt",
+   "bytes": 1303,
+   "sha256": "2b673f542e19319a50c016d15a0f7523292da806ade98f1bbc7320d5f34d8b1e"
+  },
+  {
+   "path": "results\\phase4\\phase4b_simulation_report.txt",
+   "bytes": 2152,
+   "sha256": "c6b1eaf6021f01de34b7e686ab76a6796f606dd2541f424531fb267fd4b5577c"
+  },
+  {
+   "path": "results\\phase4\\phase4c_controls_report.txt",
+   "bytes": 2041,
+   "sha256": "34da6ff473e08b4f4e2e14689f51238ecfc4e09f9f7ca99e2a70dedd9d54e8d0"
+  },
+  {
+   "path": "results\\phase4\\phase4c_report_brake_A.txt",
+   "bytes": 1717,
+   "sha256": "ac3f830840e948e493023898822ffd70845c910ac248fc3f82d63cf4093f5a3a"
+  },
+  {
+   "path": "results\\phase4\\phase4c_report_brake_B.txt",
+   "bytes": 1701,
+   "sha256": "485233917535b9c0a16d81707a350eba0da3dea5bd03d5a2a0b5e2c5b058e167"
+  },
+  {
+   "path": "results\\phase4\\phase4x_crash_cv_report.txt",
+   "bytes": 2910,
+   "sha256": "35f2e8f3debfe83e57dec239d5f0abad87a99ce2086dd3311ea3fc6b3aa03f48"
+  },
+  {
+   "path": "results\\step4\\h4d_plan.json",
+   "bytes": 1901,
+   "sha256": "30b640d3ee8a9fdb92b21d4abe746454500e595b25821b305177ffa9e7306e53"
+  },
+  {
+   "path": "results\\step4\\h4d_report.txt",
+   "bytes": 1123,
+   "sha256": "624fb44512e57e1ea6c9c07eed8fed4425faf23092cd5b6c12e9fbafdab84551"
+  },
+  {
+   "path": "results\\step4\\h4d_results.csv",
+   "bytes": 1098,
+   "sha256": "777aa906059462ff41b748d576189f28f3f6b25f4f66e8f7fb935c83f8a82918"
+  },
+  {
+   "path": "results\\step4\\locked_test\\lock.json",
+   "bytes": 294,
+   "sha256": "8f6d9ca159d955d6e07b29347b9701a480786f2fda825d7fce2dc249bcba7861"
+  },
+  {
+   "path": "results\\step4\\locked_test\\philadelphia_conflict_test.csv",
+   "bytes": 273709,
+   "sha256": "7aff2f33c9bf29190916d0e3342dc97c0100a189ce81e8d01d95b37f6448db72"
+  },
+  {
+   "path": "results\\step4\\philadelphia_conflict_dev.csv",
+   "bytes": 368975,
+   "sha256": "5ed2802afc9d0efabe184f2a61cd961836acb419c713617b1c0e2067f332a839"
+  },
+  {
+   "path": "results\\step4\\plan_registry.txt",
+   "bytes": 446,
+   "sha256": "d4d7bf34e5e04084be0ddda325a4cdcdba1e33cc5ea0cfb7fd48cfd768811dd7"
+  },
+  {
+   "path": "check_gpu_fit.py",
+   "bytes": 1883,
+   "sha256": "9fca7864df7098195fefd64b80352d62117e7a99b82b17cb954a4c854b2580eb"
+  },
+  {
+   "path": "check_h4d_columns.py",
+   "bytes": 1918,
+   "sha256": "91f861ec5b45adb5959a689ce45adff3d771a03f4d1edabf28283043e3db7706"
+  },
+  {
+   "path": "check_step1.py",
+   "bytes": 4167,
+   "sha256": "24f08addaa38f9766db59b162f302e5bf5737d5fbe796682167f2ebcdba04b57"
+  },
+  {
+   "path": "download_datasets.py",
+   "bytes": 23093,
+   "sha256": "f6ab380080271b014ace718c423d1205b44bed081aa39d4e4a73293a36b696ac"
+  },
+  {
+   "path": "freeze_v1.py",
+   "bytes": 3331,
+   "sha256": "3f2ee19b2f5b90f0a3fe7a7b166fa024cc2d33acca4402fb64061ad86df5c014"
+  },
+  {
+   "path": "freeze_v2.py",
+   "bytes": 4268,
+   "sha256": "53bdae81a87ec77de7df60924cd189dcb8fec7e4a37e61e4df82c734c7dc5ae4"
+  },
+  {
+   "path": "h4d_lock.py",
+   "bytes": 4600,
+   "sha256": "a45ea69bce24d2d6b3120d05410f9fdc49850c3b2c4f265cd0594037cd640789"
+  },
+  {
+   "path": "h4d_test.py",
+   "bytes": 9850,
+   "sha256": "546576a53266d9dd7e0b2394f79a83ce5945bf56b98a3e5d4058f094a6f54ce1"
+  },
+  {
+   "path": "osm_from_trips.py",
+   "bytes": 5657,
+   "sha256": "30d40ee735bc262ce3d41047ff1e0d28b666bcd1d9389b2a59c358d8f3447b4a"
+  },
+  {
+   "path": "osm_geofabrik.py",
+   "bytes": 8701,
+   "sha256": "aca4fb01606fd4da8211280f0374548a1d25f53ee401f1bd3410eb7e28a609db"
+  },
+  {
+   "path": "osm_segment_features.py",
+   "bytes": 6302,
+   "sha256": "443bf3425db28956fcd0932dd4db5417a17746974f28ebcf6a54920d99eda4d9"
+  },
+  {
+   "path": "phase0_overlap.py",
+   "bytes": 9779,
+   "sha256": "7d06b85cdbeac127e6c2f1be64486ee355f0d0ca79c38b3326ef2cbc66ded499"
+  },
+  {
+   "path": "phase1_panel.py",
+   "bytes": 14241,
+   "sha256": "d78788945b91527d448acefe6962f20ad6bc7188a31ad12f14c4da5a64f13089"
+  },
+  {
+   "path": "phase2_akm.py",
+   "bytes": 9607,
+   "sha256": "3d3bfe17e52f93febc658b920cbb8508186a878a8816d2849a9c72568e7f8273"
+  },
+  {
+   "path": "phase4a2_ablation.py",
+   "bytes": 8461,
+   "sha256": "7ea0335a2fb841f5400691999729a22de4411e1d5d231c4f41ac25ac00225efc"
+  },
+  {
+   "path": "phase4a_lgbm.py",
+   "bytes": 10330,
+   "sha256": "0907e378b371b3b6f8bc575c5d254d0a56b9edceeaa1f598cc8765b54c63b880"
+  },
+  {
+   "path": "phase4b2_ci.py",
+   "bytes": 5221,
+   "sha256": "e9d37ea57a7ec2670375285e5f389901bf589396c501919d43446681a7e09184"
+  },
+  {
+   "path": "phase4b_gnn.py",
+   "bytes": 20165,
+   "sha256": "3f13b82eecd4fcae84f4730730833fd2371acff7ecb553081709148e6895c2b9"
+  },
+  {
+   "path": "phase4c_interact.py",
+   "bytes": 19617,
+   "sha256": "edeb12c2a19fb2df54a4e2a9765c187ee35e1bdc9beac337d749c4092da5b256"
+  },
+  {
+   "path": "phase4x_crash_cv.py",
+   "bytes": 6440,
+   "sha256": "224c94c2fc5efd9cb1da4a866e7ff0c73e1b24258afdbe116641063aa0d80ee4"
+  },
+  {
+   "path": "step1_build.py",
+   "bytes": 7907,
+   "sha256": "37f30defb597d44285547c9ae683bef9ead1ed5781cd49bd3409dec7fd71cd34"
+  },
+  {
+   "path": "step2_phase2b.py",
+   "bytes": 16067,
+   "sha256": "3cb62e0b5d564d1f77a6a5fa234f691907e9316ceb286ba5ca83832732a675c2"
+  },
+  {
+   "path": "step2c_phase2c.py",
+   "bytes": 16498,
+   "sha256": "4c7a3e5db43a38d444c91c966cd96416e99a31ef8a92df6412b0ddbb4fed3910"
+  },
+  {
+   "path": "step3a_dev_select.py",
+   "bytes": 12889,
+   "sha256": "2f431dacc6008d3fcf00f2e11db8cb54d43a51d55049e7893eaebeabd9f33195"
+  },
+  {
+   "path": "step3b_spatial_cv.py",
+   "bytes": 7197,
+   "sha256": "8b4b98b46e45f7e0c29fc8c16ad66327be4f8c3ce4a567ad139a132484ad640a"
+  },
+  {
+   "path": "step3c_final_test.py",
+   "bytes": 14869,
+   "sha256": "c5f005fff58a6c098a95da88931c3a9bcdf7b7d32f3e2f5cbc446f024f0009f0"
+  },
+  {
+   "path": "step3d_fairness.py",
+   "bytes": 9005,
+   "sha256": "895b8a65c6e63c88ba88e3741959ce4b0a992e9a07bfa310c8025fe3e1ea4f6f"
+  },
+  {
+   "path": "step3e_mechanism.py",
+   "bytes": 6906,
+   "sha256": "6974791bb36d58b95b600da6e7a5ed43a9c329484db26ff30f5f7f99fb43375b"
+  },
+  {
+   "path": "data\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "data\\crashes.py",
+   "bytes": 1292,
+   "sha256": "3456f62de080873bc585fe7a4f1111d821970065d91ed452a37ef6a2f1197c8c"
+  },
+  {
+   "path": "data\\network.py",
+   "bytes": 880,
+   "sha256": "abc72803cd1421e7262738c924cdd82cc08bbab8cff0757fc1037b91e566e633"
+  },
+  {
+   "path": "data\\trajectories.py",
+   "bytes": 2216,
+   "sha256": "b322555b923abe91338e4ac2363173218d2e4f7c66a70fdc802f6ee56da1ccad"
+  },
+  {
+   "path": "features\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "features\\events.py",
+   "bytes": 3200,
+   "sha256": "7717c2df2fbcc02ca2dc7452e9704942455d7b3429c81fd243be0e8720590e69"
+  },
+  {
+   "path": "features\\micro.py",
+   "bytes": 2487,
+   "sha256": "c0c52d69cba3ffeabdf1402914058bc837bc3cb12d814b5978c90ee7bbd6ec13"
+  },
+  {
+   "path": "features\\segments.py",
+   "bytes": 2755,
+   "sha256": "a49ff52676d79f91754600d69f61dca387636f3c94801f667a642f60de465800"
+  },
+  {
+   "path": "models\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "models\\akm.py",
+   "bytes": 3059,
+   "sha256": "7223191b5e391e7520d714e86152aadf4ee1bd8b693e1ddc540645b7635817f1"
+  },
+  {
+   "path": "models\\akm_torch.py",
+   "bytes": 2911,
+   "sha256": "da49cc0f8d9d0efb0eb7dfa87207657bb823809e9df6f603811c4ea7e44b607b"
+  },
+  {
+   "path": "models\\npmle.py",
+   "bytes": 1579,
+   "sha256": "9ecb15df444ae6cc642dcf3a79d9b668b44622091872807d7b6cdf40ae4ff93c"
+  },
+  {
+   "path": "eval\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "eval\\crashmodel.py",
+   "bytes": 1709,
+   "sha256": "fcdf19cd729f1070b585a317a542fc044fd3e7818b1505b8e09457b2a3b5726d"
+  },
+  {
+   "path": "eval\\simulate.py",
+   "bytes": 1962,
+   "sha256": "153fb881fb7da8b3af35c286e6f25ddb94a14f387d5a02a6381b989b126cd33d"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Driver vs road decomposition of harsh braking - final prospective test (hypothesis 4)",
+  "data": {
+    "driving": "CityTrek-14K trips Jul 2017 - Mar 2019 (Philadelphia Jul 2017 - Aug 2018)",
+    "development_crashes": "Philadelphia police-reported 2016-2019 (city); FARS fatal 2017-2019 (study boxes)",
+    "test_crashes": "Philadelphia police-reported 2020-2022 (city); FARS fatal 2020-2022 (study boxes); locked since step 1, counts per driven segment only (no year inside the locked files)"
+  },
+  "braking_definitions": {
+    "primary": "A (>= 10 km/h drop in 1 s)",
+    "main_sensitivity": "B (>= 18 km/h drop in 2 s)"
+  },
+  "road_scores": {
+    "psi_2c": "phase-2c road effect: Poisson two-way model, features+network empirical-Bayes prior (PRIMARY, chosen on development data by a rule written before selection)",
+    "road_only": "same prior and shrinkage, driver effects held at zero (fair competitor)",
+    "raw": "log((events + 0.5) / km) per segment"
+  },
+  "crash_models": {
+    "M0": "basic controls C0: log AADT + missing flag, log length, road class",
+    "M1": "C0 + OSM infrastructure features (signals, stop, give-way, crossings, rail, junction size, sinuosity, max speed, lanes)",
+    "M2": "C0 + psi_2c",
+    "M3": "C0 + road_only",
+    "M4": "C0 + raw",
+    "M5": "C1 + psi_2c",
+    "fitting": "negative binomial (NB2); slopes and dispersion from development crashes; intercept re-estimated on test crashes"
+  },
+  "hypotheses": {
+    "H4a_primary": {
+      "claim": "the driver-adjusted road effect predicts future crashes better than the same road model without driver adjustment",
+      "data": "Philadelphia all crashes 2020-2022, all driven segments in the city",
+      "statistic": "test log-likelihood of M2 minus M3 (dLL)",
+      "accept_if": "dLL > 0 and the 95% spatial-block-bootstrap interval lies above 0, for BOTH definitions A and B",
+      "also_reported": "controlled rank metric: Spearman correlation between each score and the test Pearson residuals of M0 (crashes beyond what exposure and road class predict); difference psi_2c - road_only with 95% interval"
+    },
+    "H4a_secondary": {
+      "data": "FARS fatal 2020-2022 in each city",
+      "report": "dLL(M2 - M3) and dLL(M2 - M4) with 95% intervals; direction only, no acceptance rule"
+    },
+    "H4b_exploratory": {
+      "statistic": "dLL(M5 - M1): does braking add beyond the infrastructure model",
+      "report": "estimate and interval only"
+    },
+    "H4c_practical": {
+      "statistic": "ratio (LL(M2) - LL(M0)) / (LL(M1) - LL(M0)) on the TEST crashes: the share of the out-of-sample log-likelihood gain of a crash-trained infrastructure model that the braking-only score achieves without any crash data",
+      "registered_expectation": ">= 0.5 in Philadelphia (development spatial cross-validation gave about 0.70-0.75)",
+      "report": "ratio with 95% bootstrap interval; also the bootstrap sd of the M1 and M2 gains (stability)"
+    }
+  },
+  "known_limitations_registered_in_advance": [
+    "2020-2022 includes the COVID period; handled by re-estimating the intercept on test data",
+    "the planned 2020-2021-only sensitivity analysis is not possible: locked files hold 2020-2022 totals without year",
+    "Philadelphia 2022 crash counts are ~19% below 2021 (possible under-reporting)",
+    "Memphis OSM traffic-control tags are sparse"
+  ],
+  "bootstrap": {
+    "type": "spatial block, 0.02-degree tiles",
+    "replicates_primary": 1000,
+    "replicates_other": 300,
+    "seed": 2026
+  }
+}

@@ -1,0 +1,4 @@
+PLAN REGISTERED 2026-12-23 13:10:58 +0300  plan sha256 267a84dd93bd0a938429da13c80233b6a52b382d4c8cb460358ef44db5227b68  script sha256 c5f005fff58a6c098a95da88931c3a9bcdf7b7d32f3e2f5cbc446f024f0009f0
+LOCK CHECK OK 2026-12-23 13:10:58 +0300  files: philadelphia_crashes_test_all.csv, philadelphia_fars_test.csv, atlanta_fars_test.csv, memphis_fars_test.csv
+TEST DATA OPENED 2026-12-23 13:10:58 +0300
+TEST FINISHED 2026-12-23 13:23:27 +0300  report sha256 d1dd62dd060f2e428cd16f27a09c37e73f0aea31adf9087f70cdcc4b7e21184d

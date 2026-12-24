@@ -1,0 +1,37 @@
+{
+  "title": "H4d - braking-derived road effect and CONFLICT-type crashes beyond the infrastructure model",
+  "label": "confirmatory; registered after the all-crash final test and before any analysis of 2020-2022 crashes by collision type",
+  "mechanism": "harsh braking is a precursor of vehicle-vehicle conflicts; H4b (all crashes) failed because ~1/3 of crashes (pedestrian, fixed object, head-on, non-collision) are not braking conflicts (development evidence, step 3e)",
+  "data": {
+    "test": "Philadelphia PennDOT 2020-2022, CRN-deduplicated, snapped <= 20 m, driven city segments",
+    "development": "same rule, 2016-2019",
+    "conflict": "COLLISION_TYPE 1 rear-end, 4 angle, 5 sideswipe same direction",
+    "other": "all other codes, unknown included"
+  },
+  "road_score": "psi_2c (phase 2c; identical code path to the final test of step 3c)",
+  "models": {
+    "M1": "C0 + OSM infrastructure features (C1)",
+    "M5": "C1 + psi_2c",
+    "M2": "C0 + psi_2c",
+    "M3": "C0 + road_only",
+    "fitting": "NB2; slopes and dispersion from development crashes of the same type; intercept re-estimated on test"
+  },
+  "primary": {
+    "statistic": "dLL(M5 - M1) on conflict crashes 2020-2022",
+    "accept_if": "dLL > 0 and 95% spatial-block-bootstrap interval above 0, for BOTH braking definitions A and B"
+  },
+  "contrast": {
+    "statistic": "per-crash gain: dLL_conflict(M5 - M1) / n_conflict - dLL_other(M5 - M1) / n_other",
+    "accept_if": "> 0 with 95% interval above 0 for BOTH A and B",
+    "role": "mechanism specificity; H4d is 'supported' if the primary rule holds, 'supported and type-specific' if both hold"
+  },
+  "also_reported": [
+    "dLL(M5 - M1) on other-type crashes",
+    "dLL(M2 - M3) on conflict crashes (H4a-type)"
+  ],
+  "bootstrap": {
+    "type": "spatial block, 0.02-degree tiles",
+    "replicates": 1000,
+    "seed": 2026
+  }
+}

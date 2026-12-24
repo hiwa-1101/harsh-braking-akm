@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Two-Way Decomposition of Smartphone Harsh-Braking Risk: code and preregistration records"
+authors:
+  - family-names: "Hassanzadeh"
+    given-names: "Hiwa"
+    affiliation: "Department of Computer Science, College of Basic Education, University of Raparin, Rania, Kurdistan Region, Iraq"
+    email: "hiwa.ahmad@uor.edu.krd"
+  - family-names: "Azizi"
+    given-names: "Sadoon"
+    affiliation: "Department of Computer Engineering and IT, University of Kurdistan, Sanandaj, Iran"
+    email: "s.azizi@uok.ac.ir"
+license: MIT
+repository-code: "https://github.com/hiwa-1101/harsh-braking-akm"
+preferred-citation:
+  type: article
+  title: "Two-Way Decomposition of Smartphone Harsh-Braking Risk: A Preregistered Evaluation of Driver-Adjusted Road Effects as a Crash-Free Surrogate"
+  authors:
+    - family-names: "Hassanzadeh"
+      given-names: "Hiwa"
+      affiliation: "Department of Computer Science, College of Basic Education, University of Raparin, Rania, Kurdistan Region, Iraq"
+      email: "hiwa.ahmad@uor.edu.krd"
+    - family-names: "Azizi"
+      given-names: "Sadoon"
+      affiliation: "Department of Computer Engineering and IT, University of Kurdistan, Sanandaj, Iran"
+      email: "s.azizi@uok.ac.ir"
+  journal: "Accident Analysis & Prevention (submitted)"
+  year: 2026

@@ -1,0 +1,678 @@
+{
+ "freeze": "v1",
+ "time": "2026-12-23 18:54:33 +0300",
+ "n_files": 134,
+ "note": "all results and code up to and including step 3 (final registered test, fairness, mechanism)",
+ "files": [
+  {
+   "path": "results\\phase0\\atlanta_driver_segment.csv.gz",
+   "bytes": 1170137,
+   "sha256": "a25c46cc093224ef2b9cd46cb5fcbca22dce98b8322f48105a719e497d3ea34e"
+  },
+  {
+   "path": "results\\phase0\\atlanta_segment_stats.csv.gz",
+   "bytes": 659368,
+   "sha256": "9c3dbc2bb8e252391cd3c6fb27616550679b6782f7f3bc0b0493533479486b75"
+  },
+  {
+   "path": "results\\phase0\\memphis_driver_segment.csv.gz",
+   "bytes": 804771,
+   "sha256": "aaf3d3420df2d3acb26c739c4f8160792fc7728d45e4d79f93785f30bda51930"
+  },
+  {
+   "path": "results\\phase0\\memphis_segment_stats.csv.gz",
+   "bytes": 292922,
+   "sha256": "93bfa0d3becece432336f211a34e851db1758fb1343adab59b049ed76a3db5d4"
+  },
+  {
+   "path": "results\\phase0\\phase0_report.txt",
+   "bytes": 1308,
+   "sha256": "dd6104cafb405fdce6f38ada6dc73f928a1ffa3d5e5024f4139eb5e7d3813d8e"
+  },
+  {
+   "path": "results\\phase0\\phase0_summary.csv",
+   "bytes": 596,
+   "sha256": "2d666f4a5d2af1294b66ccb6e0f8fc622fb4af14d16b4553e496e86f2225e9bc"
+  },
+  {
+   "path": "results\\phase0\\philadelphia_driver_segment.csv.gz",
+   "bytes": 1175212,
+   "sha256": "85373f1d493051edc6c1e084506bdcb7949c5afedec2243c2ff4496412008173"
+  },
+  {
+   "path": "results\\phase0\\philadelphia_segment_stats.csv.gz",
+   "bytes": 566932,
+   "sha256": "12ec0b475a89e03f5565446b2a4fa5f5a7981e2d31a26e22e5c683d2ced04594"
+  },
+  {
+   "path": "results\\phase0\\study_areas.csv",
+   "bytes": 247,
+   "sha256": "59348472e53691a8ca33f7e04d6a9016918313d1e4be4b812e6995d3ba9dc978"
+  },
+  {
+   "path": "results\\phase1\\atlanta_panel.csv.gz",
+   "bytes": 2865320,
+   "sha256": "8485c6b31a0c02e46161f175c5da42a58a65b49b84a980aef885d6e23e73bef7"
+  },
+  {
+   "path": "results\\phase1\\atlanta_segments.csv.gz",
+   "bytes": 4842853,
+   "sha256": "93d381958f5a89dd73809ea419adff8117b369b81af2d429491b20dbdfb51dab"
+  },
+  {
+   "path": "results\\phase1\\memphis_panel.csv.gz",
+   "bytes": 1969368,
+   "sha256": "e9b28d4bf526acc229f40cda67a355505f4665ebf5d8946f9bf521848bee5035"
+  },
+  {
+   "path": "results\\phase1\\memphis_segments.csv.gz",
+   "bytes": 1891698,
+   "sha256": "441fbe63c0d82e9cab54e39e69c206b3daa4a695055d1ea20d19ce7a2d6ca0f2"
+  },
+  {
+   "path": "results\\phase1\\phase1_report.txt",
+   "bytes": 1278,
+   "sha256": "434ca6fefca75411ed5f9ebe4765ae736999d25082d8c282add64d05a476b21a"
+  },
+  {
+   "path": "results\\phase1\\philadelphia_panel.csv.gz",
+   "bytes": 2790067,
+   "sha256": "e3005dbd5bb6c4275061597ee9db1193f1ff26574b578cd6cd9d00b99335e4d8"
+  },
+  {
+   "path": "results\\phase1\\philadelphia_segments.csv.gz",
+   "bytes": 3927998,
+   "sha256": "0dad18bcacb5c6fc9cec0c4d85a2592b2f7ff92f6dfea8a82830656fa26df807"
+  },
+  {
+   "path": "results\\phase2\\atlanta_driver_effects.csv",
+   "bytes": 4523,
+   "sha256": "7ca26f2d2e22b8f997f270794d7cde698f97070c488da3d85a468ca766f439f8"
+  },
+  {
+   "path": "results\\phase2\\atlanta_segment_effects.csv.gz",
+   "bytes": 1117796,
+   "sha256": "13477bde420c7ea1acb58aeba5bec61170331d2f11af9d33077bce189b09608b"
+  },
+  {
+   "path": "results\\phase2\\memphis_driver_effects.csv",
+   "bytes": 3706,
+   "sha256": "430eb1437d1a0c830e7bc59b6918f61b4731ba4c15f769a3d0b4637216c72b73"
+  },
+  {
+   "path": "results\\phase2\\memphis_segment_effects.csv.gz",
+   "bytes": 505444,
+   "sha256": "2e70c9669df762258d4fa85e9391b679836744dee64b520d9b5018ecea590b84"
+  },
+  {
+   "path": "results\\phase2\\phase2_report_brake.txt",
+   "bytes": 2158,
+   "sha256": "a27b8ea4da7020b31f8f831bfaab13c0267d175b42d06bc2f1ef2c37d081881f"
+  },
+  {
+   "path": "results\\phase2\\philadelphia_driver_effects.csv",
+   "bytes": 4642,
+   "sha256": "27f13335d835ae4ad9647ef394b40c309192b918af96159ddfe22942af6044f5"
+  },
+  {
+   "path": "results\\phase2\\philadelphia_segment_effects.csv.gz",
+   "bytes": 933213,
+   "sha256": "006bb9e8ca837cce233be79e7a6e10c04941964ad8d6075ac9c2d5ebee059832"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_A_additivity_10x10.csv",
+   "bytes": 4840,
+   "sha256": "d08d1c56faa18d4646ebdfb1871cf3c1cf091a9220beddaabc373676fbd0b29f"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_A_drivers.csv",
+   "bytes": 6536,
+   "sha256": "b3e6e136c3c8483964e57a6d7684bebf0140828ebc9217d6747efafe97b0abb9"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_A_penalty_grid.csv",
+   "bytes": 647,
+   "sha256": "24503f67d6069c3b8c50162c9c9f5f29ebd7de09a99efe569add7f4d8a15de94"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_A_segments.csv.gz",
+   "bytes": 3889089,
+   "sha256": "e85cfbb25243d0d396b9dd6a62d01076e2c0208b63db3b395c22169bd513875e"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_A_simulation.csv",
+   "bytes": 20404,
+   "sha256": "0188a0c6675d4446f0ba8e6f82c798116ced22360486c524ac6d9934414247ea"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_B_additivity_10x10.csv",
+   "bytes": 4841,
+   "sha256": "fbf730771ebad914e701937f741327d053d8c762d87d688e390369db1dd67c54"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_B_drivers.csv",
+   "bytes": 6564,
+   "sha256": "3131bf824cb12ec8ebc735dce974b17eb3389185d46efb4ace111a8f8197bfae"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_B_penalty_grid.csv",
+   "bytes": 644,
+   "sha256": "b9975ab805e25a4df5cd19a15ca36d23c8cf42ec5ec62efefe7d11b27d5ed046"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_B_segments.csv.gz",
+   "bytes": 3889085,
+   "sha256": "6a2139221d5941c743f83a129503ea94047714005c1718a9c88813d351e7b51c"
+  },
+  {
+   "path": "results\\phase2b\\atlanta_brake_B_simulation.csv",
+   "bytes": 20428,
+   "sha256": "a4dc6ca629497646c22eb5e4a508e0c81971e3a0a1d4b4302eed85ad6e76278c"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_A_additivity_10x10.csv",
+   "bytes": 4810,
+   "sha256": "8e2bea7125daf2bab6746d5b791bdc0b50e03d9161cd2ba5b3c7248bf895969f"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_A_drivers.csv",
+   "bytes": 5311,
+   "sha256": "7d6a7d3d4d6c63f2da06328842ebc45b490dd042b8ee873082513c92195bc21d"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_A_penalty_grid.csv",
+   "bytes": 647,
+   "sha256": "84f515ea1fd121a2e2326dcc2f3ba8a0419dd52e82be5efc8cd380a48349e471"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_A_segments.csv.gz",
+   "bytes": 1663967,
+   "sha256": "a744df36125e7f16b60ef031a2aa7b80b0a24a92a095cc15abbd96dac8267be3"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_A_simulation.csv",
+   "bytes": 20358,
+   "sha256": "c60524a9cceb351a9b74bb204758d50d579e0482b527cfb1bcee0a6a8cbc0c0a"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_B_additivity_10x10.csv",
+   "bytes": 4798,
+   "sha256": "53ae2f178f4e109e974fba3e988a72c4f49b1d6557c8e63f3f1c8cb43e61929d"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_B_drivers.csv",
+   "bytes": 5334,
+   "sha256": "b7b187b5eabc0565e3b43b960bce6dd8626aed7aec1baece06ebd6335d81702b"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_B_penalty_grid.csv",
+   "bytes": 645,
+   "sha256": "a53b9394d4c0126e334dd4bff60ec232d78e5ab24ded60faed0590d3fd926620"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_B_segments.csv.gz",
+   "bytes": 1665609,
+   "sha256": "ec6d523462727683403f827b061c86ecf0db4e49ea2b2c0afc36a2eec996c045"
+  },
+  {
+   "path": "results\\phase2b\\memphis_brake_B_simulation.csv",
+   "bytes": 20369,
+   "sha256": "192fb004deb10f5374451354c770f2ff3a509a68b639e91e59bf4d22b2a94cfc"
+  },
+  {
+   "path": "results\\phase2b\\phase2b_report_brake_A.txt",
+   "bytes": 5414,
+   "sha256": "aafd21d06d42609bcb524d32cddbef3da0009e2efe7e89f82685d2c3a529735b"
+  },
+  {
+   "path": "results\\phase2b\\phase2b_report_brake_B.txt",
+   "bytes": 5413,
+   "sha256": "09499f056c11c334f03105e1adca5ba419ec64f1f0a3f4c40f944465be3c26bc"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_A_additivity_10x10.csv",
+   "bytes": 4847,
+   "sha256": "4ce0bc910e07a83fc0d749b6a87e247a2690622802200f3847bd8e91f6b43076"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_A_drivers.csv",
+   "bytes": 6687,
+   "sha256": "21db369752b6c1000910cff516a045f3130d5be3f989c51fe77785052fedda75"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_A_penalty_grid.csv",
+   "bytes": 647,
+   "sha256": "47865b221208d5ae814aec5f7224d2df5eb627f7fe8d7d2840f0591f499b0491"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_A_segments.csv.gz",
+   "bytes": 3151369,
+   "sha256": "5ff677864183291b1b2dab30d70e710de6347585a7b953f3798c7ffcc412a7c7"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_A_simulation.csv",
+   "bytes": 20474,
+   "sha256": "fc7b110613842ec6f108f02ca93fc4f9c8e9b7580dfb0f345c5301ded4160edd"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_B_additivity_10x10.csv",
+   "bytes": 4849,
+   "sha256": "e970f0894be7ed4c3ae5b2702a9642449013be954c5b149b6b0e86affe97892e"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_B_drivers.csv",
+   "bytes": 6684,
+   "sha256": "afc62710137baae507c6f3873b8605b26670466a612b51c6c8141d0857004b82"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_B_penalty_grid.csv",
+   "bytes": 645,
+   "sha256": "2354b7da371a6de51e12f3cc7cafecd89ae78c798fa79a21c254d237f81398f5"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_B_segments.csv.gz",
+   "bytes": 3150392,
+   "sha256": "c66c94999689d46769da2e59bfeab01a7814d781c1ef9e18409d922825ed1599"
+  },
+  {
+   "path": "results\\phase2b\\philadelphia_brake_B_simulation.csv",
+   "bytes": 20474,
+   "sha256": "f8e810088be7a3a1896cc5914eff434e47004eebeb74f63441c7620811518a42"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_brake_A_bootstrap.csv",
+   "bytes": 1059,
+   "sha256": "e6e007b2a5229727e610a52e17c095cced89116d3dd653aa551b84563a650663"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_brake_A_drivers.csv",
+   "bytes": 8440,
+   "sha256": "3ed413e9dce2a55828d6da2fc08c42b44c44b7c680eb0a40da42fe2775c7050c"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_brake_A_penalty_grid.csv",
+   "bytes": 1011,
+   "sha256": "96aa83f3f658fdef736340b65f562e088260bff9b98ace725930adf468ce7b1b"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_brake_A_prior_coefficients.csv",
+   "bytes": 843,
+   "sha256": "b4f5f98602136533a8847d7f3e472038173f325d419e86a836793378e2283d09"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_brake_A_segments.csv.gz",
+   "bytes": 4727906,
+   "sha256": "150abf904579752a4f0458331186df27b611beec6d336cf0a9bda785d1a47cf1"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_brake_A_simulation.csv",
+   "bytes": 5909,
+   "sha256": "11f8650dbf43e4d870cb8db406903f1d6691d72025ce81fa672260db92d57fc5"
+  },
+  {
+   "path": "results\\phase2c\\atlanta_segment_features.csv",
+   "bytes": 6151496,
+   "sha256": "4afb62d43ea9a89cfe44fe8014ae01f44c52944eb28487540d30df9e72125b65"
+  },
+  {
+   "path": "results\\phase2c\\memphis_brake_A_bootstrap.csv",
+   "bytes": 1059,
+   "sha256": "5db54cc90e9917989b869931dd2b4cb1d97ace63af35924084188feb639a4141"
+  },
+  {
+   "path": "results\\phase2c\\memphis_brake_A_drivers.csv",
+   "bytes": 6862,
+   "sha256": "554ebe9f987cc13851c1ecea8712c9a2eae7ca793b4cf168f738f5b1b439bdc0"
+  },
+  {
+   "path": "results\\phase2c\\memphis_brake_A_penalty_grid.csv",
+   "bytes": 1013,
+   "sha256": "8c20a99e8ca9955289108753b8d8c9551b626a0d35c42ee6032dec1d81d98b58"
+  },
+  {
+   "path": "results\\phase2c\\memphis_brake_A_prior_coefficients.csv",
+   "bytes": 837,
+   "sha256": "83ddc45da05065678b41ab711237b70f30d918a68587496f5c5b139e31690b01"
+  },
+  {
+   "path": "results\\phase2c\\memphis_brake_A_segments.csv.gz",
+   "bytes": 2015133,
+   "sha256": "4b690b309ccc86239eaca6c168c0d6d92b1e0b402268a4898c58d2fda825ef62"
+  },
+  {
+   "path": "results\\phase2c\\memphis_brake_A_simulation.csv",
+   "bytes": 5897,
+   "sha256": "7ebe6b82ea74519789d75333fae949b799d44d2b363e6e5a3151b2d12e993d9a"
+  },
+  {
+   "path": "results\\phase2c\\memphis_segment_features.csv",
+   "bytes": 2397665,
+   "sha256": "83b5eafa9d9d78bfd3129dc2f704959ffaf218eee51ab7b54627cb482ca9ff17"
+  },
+  {
+   "path": "results\\phase2c\\phase2c_report_brake_A.txt",
+   "bytes": 4961,
+   "sha256": "9b97cc0b7b0a9e48caa3d75be083ed9bf645c1089df03c25d040612925c8277b"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_brake_A_bootstrap.csv",
+   "bytes": 1070,
+   "sha256": "ff2b31c2a1cf6e5946389b23c130d26624775affc858a2679912d6618e9e690b"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_brake_A_drivers.csv",
+   "bytes": 8614,
+   "sha256": "958eb3b43412b65bcb61ac447693e25f6c0743cd8d0f3b726a3f96c01f3f62c0"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_brake_A_penalty_grid.csv",
+   "bytes": 1011,
+   "sha256": "be7c0af923c0a8ce0abcbb9f0e4cc5ba14deb83516096f6b74542d5777884a5b"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_brake_A_prior_coefficients.csv",
+   "bytes": 839,
+   "sha256": "895d802c7b68b51a0cd039f524a31814619cb7e6d5f1a34262fef68e7cec4d86"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_brake_A_segments.csv.gz",
+   "bytes": 3811225,
+   "sha256": "5c48812654478cbbfe505238f9126ad05a80385e4fc5276ba16f6f1cd1e77523"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_brake_A_simulation.csv",
+   "bytes": 5897,
+   "sha256": "c89f0de78df92f8913458b13ce28e624c322ad53a3f31a4214dcc942443fab29"
+  },
+  {
+   "path": "results\\phase2c\\philadelphia_segment_features.csv",
+   "bytes": 4985954,
+   "sha256": "81bb639f5a959f99c0719bd9f931edb37a1545f4ab96509bf0933366e804b1d4"
+  },
+  {
+   "path": "results\\step1\\atlanta_segment_crashes_dev.csv",
+   "bytes": 2538330,
+   "sha256": "6d1694ad099e1cfbf2c08ff3ec51900aef838895c0e9d0d4cf9b091575d23e3c"
+  },
+  {
+   "path": "results\\step1\\atlanta_trip_segment.csv.gz",
+   "bytes": 7834896,
+   "sha256": "255ba186ad0c6ad38a78e4ec2decac471bc0b8b0bcaac9cc5f845d8f805268a1"
+  },
+  {
+   "path": "results\\step1\\check_step1.txt",
+   "bytes": 1448,
+   "sha256": "b13d8fc6164d0c03b9f96fa978e236af14b25d584faa689ab96280fc8f3e2140"
+  },
+  {
+   "path": "results\\step1\\locked_test\\atlanta_fars_test.csv",
+   "bytes": 28483,
+   "sha256": "bc8dda7ebffa0522a2bef78840df7b55d22ad2f53300dd4db3364b51d18b7316"
+  },
+  {
+   "path": "results\\step1\\locked_test\\lock.json",
+   "bytes": 965,
+   "sha256": "dc9723cc88261d44ac73233076f7995caf1a5f639b3fb44829a00c797c88491e"
+  },
+  {
+   "path": "results\\step1\\locked_test\\memphis_fars_test.csv",
+   "bytes": 14665,
+   "sha256": "07247a3d7afed1e70453daef42de4c2626e4b4bedf0cadb92beabf9fc37a0c3b"
+  },
+  {
+   "path": "results\\step1\\locked_test\\philadelphia_crashes_test_all.csv",
+   "bytes": 94221,
+   "sha256": "f5c7fc9fd752f0b1ddd0e8874335a977634fec91061801160bbac2fd9b860f78"
+  },
+  {
+   "path": "results\\step1\\locked_test\\philadelphia_fars_test.csv",
+   "bytes": 17016,
+   "sha256": "2ec1f01d7bb649048fc505aa9671b619288b5f4086c867515c4fcebffc52d783"
+  },
+  {
+   "path": "results\\step1\\memphis_segment_crashes_dev.csv",
+   "bytes": 1059648,
+   "sha256": "fc1acb7991ccefffea001fa626acc487c2a7c4e2c021a73738198b293be0cb62"
+  },
+  {
+   "path": "results\\step1\\memphis_trip_segment.csv.gz",
+   "bytes": 5576940,
+   "sha256": "15e6303227fd19d8d34d600e457947621fff3bc6e02e661b2f956d29a70a32ba"
+  },
+  {
+   "path": "results\\step1\\philadelphia_segment_crashes_dev.csv",
+   "bytes": 2258394,
+   "sha256": "c168c944ea21aaca89e2ab340e33a7e06cfd1d383a2b73af01e78e23b8f979b0"
+  },
+  {
+   "path": "results\\step1\\philadelphia_trip_segment.csv.gz",
+   "bytes": 8310857,
+   "sha256": "89930cc0a0af3cf8c0f2969ece7558ee3d09f5ef523414c67719d3fa0f5c774f"
+  },
+  {
+   "path": "results\\step1\\step1_report.txt",
+   "bytes": 1930,
+   "sha256": "7852199e34df9ae517b8aa334c4de496b22c310af4c89e9bedd38b5419df06df"
+  },
+  {
+   "path": "results\\step3\\analysis_plan.json",
+   "bytes": 3580,
+   "sha256": "267a84dd93bd0a938429da13c80233b6a52b382d4c8cb460358ef44db5227b68"
+  },
+  {
+   "path": "results\\step3\\dev_selection.csv",
+   "bytes": 35855,
+   "sha256": "4c5c96f34ee9ab33fc52a2754adedf88ec8d737ad62b0f15468d5e32f10dbb3f"
+  },
+  {
+   "path": "results\\step3\\dev_selection_report.txt",
+   "bytes": 21385,
+   "sha256": "b124fb109da9ad16a420ef177d1d2621f53e5eb7d64b8c4ed5720f9b6a428d35"
+  },
+  {
+   "path": "results\\step3\\fairness_drivers.csv",
+   "bytes": 55830,
+   "sha256": "1f8218e6a736324c47904b91717e4cc51d969fdf941f028b5bfb405a07ca031b"
+  },
+  {
+   "path": "results\\step3\\fairness_report.txt",
+   "bytes": 4841,
+   "sha256": "5295dd1ee2d5bd814807b55f15e866c1c10724e664fffe1333d1f164e36481cf"
+  },
+  {
+   "path": "results\\step3\\final_test.csv",
+   "bytes": 5729,
+   "sha256": "cb9ba8e41f2c5e2e86e2ab14aa68385773f54f8c1b8e75ecc6e31192b7a0572c"
+  },
+  {
+   "path": "results\\step3\\final_test_report.txt",
+   "bytes": 6129,
+   "sha256": "d1dd62dd060f2e428cd16f27a09c37e73f0aea31adf9087f70cdcc4b7e21184d"
+  },
+  {
+   "path": "results\\step3\\mechanism_report.txt",
+   "bytes": 1480,
+   "sha256": "3c556b056c0e36da3fbf45d1cf6551c8bd41d695cd8593f736c777ce347cc589"
+  },
+  {
+   "path": "results\\step3\\plan_registry.txt",
+   "bytes": 523,
+   "sha256": "faad183d288b85c64f6fea99376767b98b432b53a9a4629ff4fc56a8c7a32578"
+  },
+  {
+   "path": "results\\step3\\spatial_cv.csv",
+   "bytes": 2367,
+   "sha256": "1c2e4fc7f58ca685ceeb3ab48d6960b5871b3bf7d8af0abf66412a7c904e6c33"
+  },
+  {
+   "path": "results\\step3\\spatial_cv_report.txt",
+   "bytes": 4518,
+   "sha256": "653bb85a0cb0a5862ab2f90bbbdfa9d8f454ff37a9e43873c7e82df9e3f077a0"
+  },
+  {
+   "path": "check_gpu_fit.py",
+   "bytes": 1883,
+   "sha256": "9fca7864df7098195fefd64b80352d62117e7a99b82b17cb954a4c854b2580eb"
+  },
+  {
+   "path": "check_step1.py",
+   "bytes": 4167,
+   "sha256": "24f08addaa38f9766db59b162f302e5bf5737d5fbe796682167f2ebcdba04b57"
+  },
+  {
+   "path": "download_datasets.py",
+   "bytes": 23093,
+   "sha256": "f6ab380080271b014ace718c423d1205b44bed081aa39d4e4a73293a36b696ac"
+  },
+  {
+   "path": "freeze_v1.py",
+   "bytes": 3331,
+   "sha256": "3f2ee19b2f5b90f0a3fe7a7b166fa024cc2d33acca4402fb64061ad86df5c014"
+  },
+  {
+   "path": "osm_from_trips.py",
+   "bytes": 5657,
+   "sha256": "30d40ee735bc262ce3d41047ff1e0d28b666bcd1d9389b2a59c358d8f3447b4a"
+  },
+  {
+   "path": "osm_geofabrik.py",
+   "bytes": 8701,
+   "sha256": "aca4fb01606fd4da8211280f0374548a1d25f53ee401f1bd3410eb7e28a609db"
+  },
+  {
+   "path": "osm_segment_features.py",
+   "bytes": 6302,
+   "sha256": "443bf3425db28956fcd0932dd4db5417a17746974f28ebcf6a54920d99eda4d9"
+  },
+  {
+   "path": "phase0_overlap.py",
+   "bytes": 9779,
+   "sha256": "7d06b85cdbeac127e6c2f1be64486ee355f0d0ca79c38b3326ef2cbc66ded499"
+  },
+  {
+   "path": "phase1_panel.py",
+   "bytes": 14241,
+   "sha256": "d78788945b91527d448acefe6962f20ad6bc7188a31ad12f14c4da5a64f13089"
+  },
+  {
+   "path": "phase2_akm.py",
+   "bytes": 9607,
+   "sha256": "3d3bfe17e52f93febc658b920cbb8508186a878a8816d2849a9c72568e7f8273"
+  },
+  {
+   "path": "step1_build.py",
+   "bytes": 7907,
+   "sha256": "37f30defb597d44285547c9ae683bef9ead1ed5781cd49bd3409dec7fd71cd34"
+  },
+  {
+   "path": "step2_phase2b.py",
+   "bytes": 16067,
+   "sha256": "3cb62e0b5d564d1f77a6a5fa234f691907e9316ceb286ba5ca83832732a675c2"
+  },
+  {
+   "path": "step2c_phase2c.py",
+   "bytes": 16498,
+   "sha256": "4c7a3e5db43a38d444c91c966cd96416e99a31ef8a92df6412b0ddbb4fed3910"
+  },
+  {
+   "path": "step3a_dev_select.py",
+   "bytes": 12889,
+   "sha256": "2f431dacc6008d3fcf00f2e11db8cb54d43a51d55049e7893eaebeabd9f33195"
+  },
+  {
+   "path": "step3b_spatial_cv.py",
+   "bytes": 7197,
+   "sha256": "8b4b98b46e45f7e0c29fc8c16ad66327be4f8c3ce4a567ad139a132484ad640a"
+  },
+  {
+   "path": "step3c_final_test.py",
+   "bytes": 14869,
+   "sha256": "c5f005fff58a6c098a95da88931c3a9bcdf7b7d32f3e2f5cbc446f024f0009f0"
+  },
+  {
+   "path": "step3d_fairness.py",
+   "bytes": 9005,
+   "sha256": "895b8a65c6e63c88ba88e3741959ce4b0a992e9a07bfa310c8025fe3e1ea4f6f"
+  },
+  {
+   "path": "step3e_mechanism.py",
+   "bytes": 6906,
+   "sha256": "6974791bb36d58b95b600da6e7a5ed43a9c329484db26ff30f5f7f99fb43375b"
+  },
+  {
+   "path": "data\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "data\\crashes.py",
+   "bytes": 1292,
+   "sha256": "3456f62de080873bc585fe7a4f1111d821970065d91ed452a37ef6a2f1197c8c"
+  },
+  {
+   "path": "data\\network.py",
+   "bytes": 880,
+   "sha256": "abc72803cd1421e7262738c924cdd82cc08bbab8cff0757fc1037b91e566e633"
+  },
+  {
+   "path": "data\\trajectories.py",
+   "bytes": 2216,
+   "sha256": "b322555b923abe91338e4ac2363173218d2e4f7c66a70fdc802f6ee56da1ccad"
+  },
+  {
+   "path": "features\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "features\\events.py",
+   "bytes": 3200,
+   "sha256": "7717c2df2fbcc02ca2dc7452e9704942455d7b3429c81fd243be0e8720590e69"
+  },
+  {
+   "path": "features\\micro.py",
+   "bytes": 2487,
+   "sha256": "c0c52d69cba3ffeabdf1402914058bc837bc3cb12d814b5978c90ee7bbd6ec13"
+  },
+  {
+   "path": "features\\segments.py",
+   "bytes": 2755,
+   "sha256": "a49ff52676d79f91754600d69f61dca387636f3c94801f667a642f60de465800"
+  },
+  {
+   "path": "models\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "models\\akm.py",
+   "bytes": 3059,
+   "sha256": "7223191b5e391e7520d714e86152aadf4ee1bd8b693e1ddc540645b7635817f1"
+  },
+  {
+   "path": "models\\akm_torch.py",
+   "bytes": 2911,
+   "sha256": "da49cc0f8d9d0efb0eb7dfa87207657bb823809e9df6f603811c4ea7e44b607b"
+  },
+  {
+   "path": "models\\npmle.py",
+   "bytes": 1579,
+   "sha256": "9ecb15df444ae6cc642dcf3a79d9b668b44622091872807d7b6cdf40ae4ff93c"
+  },
+  {
+   "path": "eval\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "eval\\crashmodel.py",
+   "bytes": 1709,
+   "sha256": "fcdf19cd729f1070b585a317a542fc044fd3e7818b1505b8e09457b2a3b5726d"
+  },
+  {
+   "path": "eval\\simulate.py",
+   "bytes": 1962,
+   "sha256": "153fb881fb7da8b3af35c286e6f25ddb94a14f387d5a02a6381b989b126cd33d"
+  }
+ ]
+}

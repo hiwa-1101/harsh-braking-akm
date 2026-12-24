@@ -1,0 +1,18 @@
+# Python 3.12 (the analysis was run with Python 3.12 on Windows 11)
+numpy
+pandas
+scipy
+matplotlib
+requests
+tqdm
+networkx
+osmnx>=2.0
+osmium
+geopandas
+shapely
+pyproj
+lightgbm
+kagglehub
+# PyTorch: install the build that matches your machine from https://pytorch.org
+# (the GNN prior and interaction models were run on an NVIDIA RTX 4080 with CUDA)
+torch

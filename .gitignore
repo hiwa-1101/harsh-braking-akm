@@ -1,0 +1,22 @@
+# Credentials: never commit
+kaggle.json
+.kaggle/
+*.env
+.env
+
+# Raw and derived data are not redistributed; use download_datasets.py
+raw/
+cache/
+data_raw/
+*.osm.pbf
+*.graphml
+*.gpkg
+*.csv.gz
+*.npz
+results/step1/locked_test/
+results/step4/locked_test/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

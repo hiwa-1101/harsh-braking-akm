@@ -1,0 +1,26 @@
+{
+  "philadelphia_crashes_test_all.csv": {
+    "sha256": "f5c7fc9fd752f0b1ddd0e8874335a977634fec91061801160bbac2fd9b860f78",
+    "rows": 3914,
+    "written": "2026-12-22 17:44:54",
+    "note": "PHL crashes 2020-2022 per driven segment, <= 20 m"
+  },
+  "philadelphia_fars_test.csv": {
+    "sha256": "2ec1f01d7bb649048fc505aa9671b619288b5f4086c867515c4fcebffc52d783",
+    "rows": 710,
+    "written": "2026-12-22 17:45:07",
+    "note": "FARS 2020-2022 per driven segment, <= 20 m"
+  },
+  "atlanta_fars_test.csv": {
+    "sha256": "bc8dda7ebffa0522a2bef78840df7b55d22ad2f53300dd4db3364b51d18b7316",
+    "rows": 1238,
+    "written": "2026-12-22 17:47:09",
+    "note": "FARS 2020-2022 per driven segment, <= 20 m"
+  },
+  "memphis_fars_test.csv": {
+    "sha256": "07247a3d7afed1e70453daef42de4c2626e4b4bedf0cadb92beabf9fc37a0c3b",
+    "rows": 611,
+    "written": "2026-12-22 17:48:16",
+    "note": "FARS 2020-2022 per driven segment, <= 20 m"
+  }
+}

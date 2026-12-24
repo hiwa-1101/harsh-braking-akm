@@ -1,0 +1,37 @@
+event,city,model,pct,lo,hi
+brake_A,philadelphia,"LightGBM, road features only",7.638079945762229,,
+brake_A,philadelphia,LightGBM with target encoding,-1.180447380902282,-2.8152389860628495,0.38745379596070145
+brake_A,philadelphia,LightGBM boosted from the additive model,-1.7637309127907836,-2.4119441189913973,-1.1327827637694314
+brake_A,philadelphia,"LightGBM hybrid, road features only",-0.9115815515061897,-1.540450510682524,-0.25420792213199184
+brake_A,philadelphia,GNN prior inside the additive model (4b),-0.6062454099090129,-0.8235123299282264,-0.3905645858176848
+brake_A,philadelphia,Driver x road interaction (4c v3),0.02614950799003457,-0.026633522959890982,0.07644260609774947
+brake_A,atlanta,"LightGBM, road features only",7.805161032127039,,
+brake_A,atlanta,LightGBM with target encoding,-1.9751330757941905,-3.4645039503156485,-0.5389864987361944
+brake_A,atlanta,LightGBM boosted from the additive model,-2.5880634901410056,-3.6565023013150957,-1.4228830593772517
+brake_A,atlanta,"LightGBM hybrid, road features only",-1.4674432092812908,-2.2403627151563117,-0.8437283104519294
+brake_A,atlanta,GNN prior inside the additive model (4b),-1.0542175911168032,-1.5846256404803085,-0.571096128520956
+brake_A,atlanta,Driver x road interaction (4c v3),0.04063909118366978,-0.008474553853257585,0.09949985161971779
+brake_A,memphis,"LightGBM, road features only",11.482509091924321,,
+brake_A,memphis,LightGBM with target encoding,-0.41994474620526073,-2.292508014092434,1.358093001031202
+brake_A,memphis,LightGBM boosted from the additive model,-1.905024799927909,-3.3698349377238945,-0.6965706526426908
+brake_A,memphis,"LightGBM hybrid, road features only",-0.8570750564426922,-1.3899495608565458,-0.3536382939503875
+brake_A,memphis,GNN prior inside the additive model (4b),-1.522296444668405,-2.3128667935204654,-0.6885058091998719
+brake_A,memphis,Driver x road interaction (4c v3),0.24533537110065196,0.017925525428317685,0.5527137578324749
+brake_B,philadelphia,"LightGBM, road features only",5.690491567647053,,
+brake_B,philadelphia,LightGBM with target encoding,-1.44699678110675,-2.9004646214704066,-0.1474602320742033
+brake_B,philadelphia,LightGBM boosted from the additive model,-1.7792842803663274,-2.797213553555575,-0.902414969082084
+brake_B,philadelphia,"LightGBM hybrid, road features only",-0.9151841314460147,-1.4743380148885725,-0.3821863322346079
+brake_B,philadelphia,GNN prior inside the additive model (4b),-0.8057903223530568,-1.1000114009342408,-0.5290032674509851
+brake_B,philadelphia,Driver x road interaction (4c v3),-0.019102210526773116,-0.07220297732628134,0.027904550345521497
+brake_B,atlanta,"LightGBM, road features only",6.201554212608373,,
+brake_B,atlanta,LightGBM with target encoding,-2.808859753465393,-4.253712489721076,-1.4167804394194894
+brake_B,atlanta,LightGBM boosted from the additive model,-3.0921966621781847,-4.286387639846691,-1.8783015877387828
+brake_B,atlanta,"LightGBM hybrid, road features only",-1.6339248742960772,-2.2724756762011262,-1.0645266950980823
+brake_B,atlanta,GNN prior inside the additive model (4b),-1.0908970572715537,-1.5092326796777817,-0.6901382910973631
+brake_B,atlanta,Driver x road interaction (4c v3),0.011088994688720273,0.0012606366179864655,0.020718981778283508
+brake_B,memphis,"LightGBM, road features only",9.411820809314504,,
+brake_B,memphis,LightGBM with target encoding,-1.8265398747152708,-3.953566916586149,0.08514512058936904
+brake_B,memphis,LightGBM boosted from the additive model,-2.374100759503908,-3.504552436201294,-1.2657762832989414
+brake_B,memphis,"LightGBM hybrid, road features only",-0.9714597752377766,-1.4973981923456567,-0.44658424884065184
+brake_B,memphis,GNN prior inside the additive model (4b),-2.070844441315766,-2.9939029411514246,-1.126865759147324
+brake_B,memphis,Driver x road interaction (4c v3),-0.007102194650226608,-0.0827659250449836,0.07684234348460209

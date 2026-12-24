@@ -1,0 +1,22 @@
+name: harsh-braking-akm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - requests
+  - tqdm
+  - networkx
+  - osmnx>=2.0
+  - pyosmium
+  - geopandas
+  - shapely
+  - pyproj
+  - lightgbm
+  - pip
+  - pip:
+      - kagglehub
+      # install torch separately to match your CUDA version: https://pytorch.org
