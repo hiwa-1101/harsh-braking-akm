@@ -1,0 +1,33 @@
+CONFIRMATORY TEST ON VED, started 2026-12-25 14:28:17 +0300
+registration https://osf.io/pe3z2 | freeze.json 1728ff46ab1f6c6e90c49a0e4375cee1773cd6110dc6b8d3bed109e722b1303c
+54 weekly files, first arrival on this computer 2026-12-25 14:25:25
+hashes of the files: ved_file_hashes.txt, sha256 3ed81f638a5e461b7e2c8d1090a2b54108124a4c141186494dd4ace5f0428c84
+
+===== READING =====
+   54 files, 4,855 hours, speed known 91.5%, moving seconds within 30 m of a road 96.2%
+   seconds that reuse the speed reading of the second before 9.9%; rows dropped more than a day after the trip start 0
+   384 cars, 32,540 trips, 161,842 km, harsh brakes A 135,284 and B 55,587
+
+===== RESULTS, ANN ARBOR =====
+   --- definition A
+   V1  score repeats on other roads and trips: 0.74 [0.69, 0.79] (335 cars); brakes per km repeats 0.67
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +25.5% [+20.9, +30.4]
+   V3  usual roads: error with the reference from other cities is +4.5% [+2.4, +6.7] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -176.7%; score x roads against the usual way, new roads +29.9% [+23.9, +35.2]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.68 (1,064 roads, 5.3 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.83 (1,064 roads, 16.0 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.89 (1,064 roads, 53.3 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.64 [0.58, 0.69] (335 cars); brakes per km repeats 0.57
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +12.3% [+8.9, +16.1]
+   V3  usual roads: error with the reference from other cities is +3.5% [+1.7, +5.3] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -115.0%; score x roads against the usual way, new roads +17.9% [+11.9, +23.8]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.57 (1,064 roads, 2.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.77 (1,064 roads, 6.6 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.87 (1,064 roads, 22.0 brakes per road and group)
+
+===== REGISTERED DECISIONS (definition A, definition B) =====
+   V1 a car's score comes back on other roads and other trips: [True, True] -> SUPPORTED
+   V2 score x roads, with the reference from other cities, beats the usual way: [True, True] -> SUPPORTED
+   V3 the reference from other cities is nearly as good as the local reference: [True, True] -> SUPPORTED
+finished 2026-12-25 14:31:18 +0300

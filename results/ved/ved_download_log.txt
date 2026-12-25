@@ -1,0 +1,11 @@
+2026-12-25 14:24:36 +0300  registered files unchanged; registration https://osf.io/pe3z2, 2026-12-25 11:20 UTC
+2026-12-25 14:24:36 +0300  download starts: https://github.com/gsoh/VED/archive/refs/heads/master.zip
+2026-12-25 14:25:24 +0300  downloaded: VED-master.zip, 176 MB, sha256 45ce3e736b13510618821dfb08c6577620fd75824395f6491da3c20fa1c67494
+2026-12-25 14:25:24 +0300     in the repository: VED-master/Data/VED_DynamicData_Part1.7z (82.7 MB)
+2026-12-25 14:25:24 +0300     in the repository: VED-master/Data/VED_DynamicData_Part2.7z (93.7 MB)
+2026-12-25 14:25:24 +0300     in the repository: VED-master/Data/VED_Static_Data_ICE&HEV.xlsx (0.0 MB)
+2026-12-25 14:25:24 +0300     in the repository: VED-master/Data/VED_Static_Data_PHEV&EV.xlsx (0.0 MB)
+2026-12-25 14:25:24 +0300     in the repository: VED-master/LICENSE (0.0 MB)
+2026-12-25 14:25:24 +0300     in the repository: VED-master/README.md (0.0 MB)
+2026-12-25 14:25:25 +0300  unpacking VED_DynamicData_Part1.7z, sha256 44d53754fd39e196171ec09f123604375d0248d5c06a97d6695ef0e22a948c61
+2026-12-25 14:25:31 +0300  unpacking VED_DynamicData_Part2.7z, sha256 a235c894e619a9e06b6c28c6e68593e26f4b168265cd2c45a0f3a43e646bc701

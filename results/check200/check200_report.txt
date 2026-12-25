@@ -1,0 +1,67 @@
+CHECK 200 - fair and hard test of the driver score (exploratory, no crash data; halves share no road and no trip)
+
+===== definition A: error in predicting each driver's future harsh brakes (100 random splits) =====
+   PHILADELPHIA: 100 drivers, 25 harsh brakes each in the scoring half
+      same driver, other roads and other trips: rank correlation adjusted 0.80, raw 0.79 | of the top 10%, again in the adjusted top 10%: adjusted 76%, raw 54%
+      error explained by the raw score against km alone: 63%
+      adjusted, all features                 error against raw score: -44.7% (gain +44.7 [+39.8, +49.1])
+      adjusted, road class only              error against raw score: -37.4% (gain +37.4 [+33.1, +41.3])
+      adjusted, learned in the other cities  error against raw score: -44.9% (gain +44.9 [+39.7, +49.5])
+   ATLANTA: 100 drivers, 22 harsh brakes each in the scoring half
+      same driver, other roads and other trips: rank correlation adjusted 0.80, raw 0.78 | of the top 10%, again in the adjusted top 10%: adjusted 38%, raw 29%
+      error explained by the raw score against km alone: 57%
+      adjusted, all features                 error against raw score: -36.7% (gain +36.7 [+28.4, +44.6])
+      adjusted, road class only              error against raw score: -30.0% (gain +30.0 [+22.9, +36.6])
+      adjusted, learned in the other cities  error against raw score: -36.1% (gain +36.1 [+27.8, +44.6])
+   MEMPHIS: 80 drivers, 18 harsh brakes each in the scoring half
+      same driver, other roads and other trips: rank correlation adjusted 0.80, raw 0.73 | of the top 10%, again in the adjusted top 10%: adjusted 59%, raw 48%
+      error explained by the raw score against km alone: 50%
+      adjusted, all features                 error against raw score: -39.0% (gain +39.0 [+30.3, +46.7])
+      adjusted, road class only              error against raw score: -33.9% (gain +33.9 [+26.6, +40.6])
+      adjusted, learned in the other cities  error against raw score: -37.9% (gain +37.9 [+30.4, +44.8])
+   ALL THREE CITIES (280 drivers)
+      adjusted, all features                 gain +40.4% [+36.3, +44.3], positive in 3 of 3 cities
+      adjusted, road class only              gain +33.9% [+30.6, +37.3]
+      adjusted, learned in the other cities  gain +40.0% [+35.8, +43.7], positive in 3 of 3 cities
+   HOW MANY TRIPS? scoring trips per driver (only their part on the scoring roads counts), at least 2 km
+        3 trips: rank correlation 0.57 (raw 0.52), 3 brakes per driver, gain over raw +32.0% [+28.4, +35.4]
+        5 trips: rank correlation 0.64 (raw 0.61), 4 brakes per driver, gain over raw +32.3% [+28.8, +35.6]
+       10 trips: rank correlation 0.73 (raw 0.69), 9 brakes per driver, gain over raw +35.4% [+31.9, +38.9]
+       15 trips: rank correlation 0.76 (raw 0.72), 13 brakes per driver, gain over raw +37.1% [+33.3, +40.6]
+       25 trips: rank correlation 0.80 (raw 0.76), 22 brakes per driver, gain over raw +39.3% [+35.0, +43.1]
+
+===== definition B: error in predicting each driver's future harsh brakes (100 random splits) =====
+   PHILADELPHIA: 100 drivers, 22 harsh brakes each in the scoring half
+      same driver, other roads and other trips: rank correlation adjusted 0.75, raw 0.74 | of the top 10%, again in the adjusted top 10%: adjusted 64%, raw 43%
+      error explained by the raw score against km alone: 56%
+      adjusted, all features                 error against raw score: -44.4% (gain +44.4 [+39.4, +48.8])
+      adjusted, road class only              error against raw score: -37.5% (gain +37.5 [+33.1, +41.6])
+      adjusted, learned in the other cities  error against raw score: -44.4% (gain +44.4 [+39.0, +48.8])
+   ATLANTA: 100 drivers, 21 harsh brakes each in the scoring half
+      same driver, other roads and other trips: rank correlation adjusted 0.79, raw 0.75 | of the top 10%, again in the adjusted top 10%: adjusted 45%, raw 31%
+      error explained by the raw score against km alone: 53%
+      adjusted, all features                 error against raw score: -37.4% (gain +37.4 [+29.1, +45.3])
+      adjusted, road class only              error against raw score: -31.0% (gain +31.0 [+24.0, +37.5])
+      adjusted, learned in the other cities  error against raw score: -36.9% (gain +36.9 [+29.0, +44.9])
+   MEMPHIS: 80 drivers, 16 harsh brakes each in the scoring half
+      same driver, other roads and other trips: rank correlation adjusted 0.78, raw 0.70 | of the top 10%, again in the adjusted top 10%: adjusted 51%, raw 35%
+      error explained by the raw score against km alone: 43%
+      adjusted, all features                 error against raw score: -36.8% (gain +36.8 [+28.8, +44.1])
+      adjusted, road class only              error against raw score: -31.6% (gain +31.6 [+25.4, +37.4])
+      adjusted, learned in the other cities  error against raw score: -36.1% (gain +36.1 [+29.6, +42.3])
+   ALL THREE CITIES (280 drivers)
+      adjusted, all features                 gain +39.9% [+35.9, +43.9], positive in 3 of 3 cities
+      adjusted, road class only              gain +33.6% [+30.3, +36.9]
+      adjusted, learned in the other cities  gain +39.5% [+35.6, +43.5], positive in 3 of 3 cities
+   HOW MANY TRIPS? scoring trips per driver (only their part on the scoring roads counts), at least 2 km
+        3 trips: rank correlation 0.52 (raw 0.47), 2 brakes per driver, gain over raw +33.6% [+29.7, +37.1]
+        5 trips: rank correlation 0.60 (raw 0.56), 4 brakes per driver, gain over raw +33.2% [+29.7, +36.7]
+       10 trips: rank correlation 0.69 (raw 0.64), 8 brakes per driver, gain over raw +35.3% [+31.9, +38.8]
+       15 trips: rank correlation 0.73 (raw 0.68), 12 brakes per driver, gain over raw +36.7% [+33.0, +40.4]
+       25 trips: rank correlation 0.77 (raw 0.73), 19 brakes per driver, gain over raw +38.9% [+34.8, +42.6]
+
+READING RULES (definition A, definition B)
+   F1 the score belongs to the driver: [True, True] -> HOLDS
+   F2 adjusting helps a fair user: [True, True] -> HOLDS
+   F3 the adjustment travels between cities: [True, True] -> HOLDS
+finished in 1 min

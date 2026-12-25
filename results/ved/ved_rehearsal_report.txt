@@ -1,0 +1,77 @@
+REHEARSAL (2026-12-25 13:35:11 +0300). Not evidence: the three cities were used to find the idea.
+
+===== PHILADELPHIA as if it were new; reference from the other two cities, free map only =====
+   --- definition A
+   V1  score repeats on other roads and trips: 0.79 [0.70, 0.85] (100 cars); brakes per km repeats 0.78
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +36.2% [+26.4, +43.6]
+   V3  usual roads: error with the reference from other cities is -1.3% [-2.9, +0.3] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -208.5%; score x roads against the usual way, new roads +43.5% [+36.3, +50.0]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.03 (283 roads, 0.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.13 (283 roads, 0.3 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.26 (283 roads, 1.0 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.73 [0.62, 0.81] (100 cars); brakes per km repeats 0.73
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +34.0% [+25.1, +41.0]
+   V3  usual roads: error with the reference from other cities is -0.2% [-1.3, +1.0] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -203.6%; score x roads against the usual way, new roads +42.7% [+35.4, +49.4]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.05 (283 roads, 0.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.16 (283 roads, 0.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.27 (283 roads, 0.8 brakes per road and group)
+
+===== ATLANTA as if it were new; reference from the other two cities, free map only =====
+   --- definition A
+   V1  score repeats on other roads and trips: 0.79 [0.70, 0.84] (100 cars); brakes per km repeats 0.79
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +23.8% [+16.1, +31.7]
+   V3  usual roads: error with the reference from other cities is -0.2% [-2.1, +1.7] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -246.6%; score x roads against the usual way, new roads +33.2% [+24.5, +40.5]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.05 (354 roads, 0.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.12 (354 roads, 0.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.23 (354 roads, 0.7 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.77 [0.67, 0.83] (100 cars); brakes per km repeats 0.75
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +24.5% [+16.7, +32.6]
+   V3  usual roads: error with the reference from other cities is -0.3% [-2.2, +1.7] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -257.5%; score x roads against the usual way, new roads +34.0% [+25.6, +41.7]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.07 (354 roads, 0.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.14 (354 roads, 0.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.24 (354 roads, 0.6 brakes per road and group)
+
+===== MEMPHIS as if it were new; reference from the other two cities, free map only =====
+   --- definition A
+   V1  score repeats on other roads and trips: 0.79 [0.70, 0.84] (80 cars); brakes per km repeats 0.72
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +41.1% [+26.3, +53.3]
+   V3  usual roads: error with the reference from other cities is +2.1% [+0.1, +4.2] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -76.7%; score x roads against the usual way, new roads +38.0% [+28.0, +46.1]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.08 (305 roads, 0.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.18 (305 roads, 0.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.33 (305 roads, 0.6 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.77 [0.66, 0.82] (80 cars); brakes per km repeats 0.70
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +38.7% [+24.5, +51.9]
+   V3  usual roads: error with the reference from other cities is +1.2% [-0.4, +3.0] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -80.5%; score x roads against the usual way, new roads +36.2% [+26.5, +44.5]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.08 (305 roads, 0.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.16 (305 roads, 0.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.29 (305 roads, 0.5 brakes per road and group)
+
+===== VED READER with INVENTED cars on real Ann Arbor streets (no real data) =====
+   2 files, 228 hours, speed known 100.0%, moving seconds within 30 m of a road 94.9%
+   seconds that reuse the speed reading of the second before 0.0%; rows dropped more than a day after the trip start 0
+   40 cars, 947 trips, 9,634 km, harsh brakes A 7,651 and B 1,444
+   --- definition A
+   V1  score repeats on other roads and trips: 0.86 [0.73, 0.92] (40 cars); brakes per km repeats 0.90
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by -46.9% [-75.9, -23.7]
+   V3  usual roads: error with the reference from other cities is +46.4% [+23.4, +75.0] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -18.3%; score x roads against the usual way, new roads -29.4% [-46.1, -12.1]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.23 (40 roads, 1.5 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.40 (40 roads, 3.6 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.66 (40 roads, 10.7 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.64 [0.43, 0.76] (40 cars); brakes per km repeats 0.64
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by -2.7% [-10.6, +5.4]
+   V3  usual roads: error with the reference from other cities is +2.3% [-5.8, +10.3] against the local reference
+       no pass mark: score x later km against the usual way, usual roads +0.7%; score x roads against the usual way, new roads -1.2% [-7.0, +3.3]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.05 (40 roads, 0.3 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.13 (40 roads, 0.7 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.27 (40 roads, 2.2 brakes per road and group)
+   The invented numbers mean nothing. The rehearsal passes if this line is reached.

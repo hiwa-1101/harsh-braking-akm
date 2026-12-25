@@ -1,0 +1,52 @@
+REHEARSAL on Philadelphia 2016-2019 (2026-12-25 02:01:14 +0300). Not evidence: these crashes were used to find the idea.
+   rows 85,738 | in 2016-2019 54,855 | after removing repeated identifiers 37,486 | with coordinates 37,486
+   crashes per year: {2016: 10224, 2017: 9008, 2018: 9067, 2019: 9187}
+   within 20 m of a road 97.0% | on the 9,834 test segments 13,647
+   same counts as the development file: True (difference 0 crashes)
+   segments 9,834, road length 890 km, tiles 115, crashes 13,647
+   share of crashes on the top 5, 10 and 20% of road length, then signals minus the rule [95% interval]
+   signals per km                     |  15.6                       |  25.4                       |  42.4                      
+   AADT                               |   5.4  +10.2 [+7.4, +13.2] |  13.3  +12.0 [+8.5, +15.5] |  29.8  +12.6 [+8.1, +16.1]
+   junction size per km               |  11.6   +4.1 [+1.9, +5.8] |  20.9   +4.4 [+2.4, +6.2] |  34.9   +7.5 [+4.9, +10.0]
+   short segments first               |  10.8   +4.8 [+3.0, +6.7] |  19.3   +6.1 [+3.9, +7.9] |  33.8   +8.6 [+6.0, +11.3]
+   --- definition A
+   H1  AADT x weights, same city      |   9.9   +5.8 [+3.5, +8.3] |  20.1   +5.3 [+2.8, +7.8] |  35.4   +7.0 [+4.0, +10.0]
+   H2  harsh brakes per km of road    |   8.7   +7.0 [+4.1, +9.7] |  14.1  +11.3 [+8.0, +14.2] |  28.7  +13.7 [+9.9, +17.3]
+       AADT x weights, other city     |  11.2   +4.4 [+1.9, +6.4] |  21.7   +3.7 [+1.3, +6.3] |  37.4   +5.0 [+2.0, +7.8]
+   H3  weights beyond volume, length, class, signals, junctions: +21.1 [+2.0, +40.4] log-likelihood (slopes from 2016-2019)
+   --- definition B
+   H1  AADT x weights, same city      |  10.0   +5.6 [+3.1, +8.1] |  20.7   +4.7 [+2.3, +7.1] |  36.4   +6.0 [+3.0, +9.0]
+   H2  harsh brakes per km of road    |   7.7   +7.9 [+5.3, +10.3] |  13.8  +11.5 [+8.6, +14.6] |  29.7  +12.7 [+9.2, +16.2]
+       AADT x weights, other city     |  12.1   +3.6 [+1.1, +6.0] |  21.9   +3.5 [+0.9, +6.0] |  38.3   +4.1 [+1.2, +7.0]
+   H3  weights beyond volume, length, class, signals, junctions: +20.6 [+1.5, +40.0] log-likelihood (slopes from 2016-2019)
+   EXPECTED from check 182 at 10%: signals 25.4; same-city weights 20.1 (A), 20.7 (B); harsh brakes 14.1 (A), 13.8 (B)
+   H3 is fitted and tested on the same crashes here, so its value means nothing.
+
+ATLANTA CODE CHECK with INVENTED crashes (random points on random segments, no real data)
+   rows 60,000 | in 2020-2024 60,000 | after removing repeated identifiers 60,000 | with coordinates 60,000
+   crashes per year: {2020: 11879, 2021: 11926, 2022: 11986, 2023: 12073, 2024: 12136}
+   counties left out, with their crashes: {'BANKS': 2, 'BARROW': 453, 'BARTOW': 325, 'BUTTS': 23, 'CARROLL': 6, 'CATOOSA': 2, 'CLARKE': 272, 'DAWSON': 47, 'FRANKLIN': 65, 'GILMER': 23, 'GORDON': 3, 'GREENE': 3, 'HALL': 414, 'HARALSON': 2, 'HARRIS': 31, 'HART': 35, 'JACKSON': 87, 'LUMPKIN': 85, 'MERIWETHER': 1, 'MONROE': 1, 'OCONEE': 90, 'PICKENS': 9, 'POLK': 70, 'SPALDING': 388, 'STEPHENS': 32, 'TROUP': 30}
+   covered counties with driven segments: ['CHEROKEE', 'CLAYTON', 'COBB', 'COWETA', 'DEKALB', 'DOUGLAS', 'FAYETTE', 'FORSYTH', 'FULTON', 'GWINNETT', 'HENRY', 'NEWTON', 'PAULDING', 'ROCKDALE', 'WALTON']
+   within 20 m of a road 100.0% | on the 76,477 test segments 57,500
+   rows 60,000 | in 2020-2024 60,000 | after removing repeated identifiers 60,000 | with coordinates 60,000
+   crashes per year: {2020: 11879, 2021: 11926, 2022: 11986, 2023: 12073, 2024: 12136}
+   counties left out, with their crashes: {'BANKS': 2, 'BARROW': 453, 'BARTOW': 325, 'BUTTS': 23, 'CARROLL': 6, 'CATOOSA': 2, 'CLARKE': 272, 'DAWSON': 47, 'FRANKLIN': 65, 'GILMER': 23, 'GORDON': 3, 'GREENE': 3, 'HALL': 414, 'HARALSON': 2, 'HARRIS': 31, 'HART': 35, 'JACKSON': 87, 'LUMPKIN': 85, 'MERIWETHER': 1, 'MONROE': 1, 'OCONEE': 90, 'PICKENS': 9, 'POLK': 70, 'SPALDING': 388, 'STEPHENS': 32, 'TROUP': 30}
+   covered counties with driven segments: ['CHEROKEE', 'CLAYTON', 'COBB', 'COWETA', 'DEKALB', 'DOUGLAS', 'FAYETTE', 'FORSYTH', 'FULTON', 'GWINNETT', 'HENRY', 'NEWTON', 'PAULDING', 'ROCKDALE', 'WALTON']
+   within 20 m of a road 100.0% | on the 76,477 test segments 57,500
+   segments 76,477, road length 8,072 km, tiles 1537, crashes 57,500
+   share of crashes on the top 5, 10 and 20% of road length, then signals minus the rule [95% interval]
+   signals per km                     |  11.0                       |  15.1                       |  33.1                      
+   AADT                               |   7.1   +4.0 [+3.1, +4.8] |  13.0   +2.1 [+1.0, +3.1] |  25.5   +7.6 [+4.0, +10.4]
+   junction size per km               |  24.3  -13.3 [-13.8, -12.7] |  38.4  -23.3 [-24.2, -22.4] |  57.0  -23.9 [-27.9, -21.2]
+   short segments first               |  24.9  -13.8 [-14.4, -13.3] |  39.0  -23.8 [-24.7, -23.0] |  57.5  -24.4 [-28.4, -21.6]
+   --- definition A
+   H1  AADT x weights, same city      |  12.3   -1.3 [-1.8, -0.8] |  22.5   -7.4 [-8.4, -6.5] |  39.7   -6.6 [-10.3, -3.9]
+   H2  harsh brakes per km of road    |   4.7   +6.3 [+5.9, +6.8] |  11.7   +3.4 [+0.9, +6.0] |  45.1  -12.1 [-15.8, -9.5]
+       AADT x weights, other city     |  10.9   +0.2 [-0.3, +0.7] |  19.9   -4.8 [-5.7, -4.0] |  36.1   -3.0 [-6.7, -0.4]
+   H3  weights beyond volume, length, class, signals, junctions: -1.3 [-2.4, -0.1] log-likelihood (spatial cross-validation, no pass mark)
+   --- definition B
+   H1  AADT x weights, same city      |  12.4   -1.4 [-1.9, -0.8] |  22.5   -7.3 [-8.3, -6.5] |  39.4   -6.3 [-10.0, -3.6]
+   H2  harsh brakes per km of road    |   4.7   +6.3 [+5.9, +6.8] |  13.9   +1.2 [-1.2, +3.9] |  46.2  -13.1 [-16.9, -10.5]
+       AADT x weights, other city     |  11.1   -0.1 [-0.5, +0.4] |  19.9   -4.8 [-5.7, -4.0] |  35.9   -2.8 [-6.5, -0.2]
+   H3  weights beyond volume, length, class, signals, junctions: -1.3 [-2.3, -0.4] log-likelihood (spatial cross-validation, no pass mark)
+   These Atlanta numbers mean nothing. The check passes if this line is reached.

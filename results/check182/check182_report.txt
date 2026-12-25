@@ -1,0 +1,254 @@
+CHECK 182 - braking against traffic signals (exploratory, development data only)
+
+===== brake_A: 9,834 segments without freeways and ramps (of 10,487), 13,647 crashes =====
+driving per segment: median 0.12 km, 1,430 harsh brakes, 90% of segments with none; spread of own braking: gamma variance 2.03
+1) NO CRASH DATA: % of crashes on the top 5 / 10 / 20% of road length; last column: signals minus this rule at 10%
+   signals per km                15.6 /  25.4 /  42.4
+   junction size per km          11.6 /  20.9 /  34.9    +4.4 [+2.4, +6.2]
+   short segments first          10.8 /  19.3 /  33.8    +6.1 [+3.8, +7.8]
+   AADT                           5.4 /  13.3 /  29.8   +12.0 [+8.6, +15.7]
+   harsh brakes per km of road    8.7 /  14.1 /  28.7   +11.3 [+8.0, +14.3]
+   harsh-braking rate             4.4 /   8.8 /  17.1   +16.6 [+12.9, +19.9]
+   AADT x braking PHL             9.9 /  20.1 /  35.4    +5.3 [+3.0, +7.8]
+   AADT x braking ATL            11.2 /  21.7 /  37.4    +3.7 [+1.5, +6.2]
+   AADT x braking ATL+MEM         8.9 /  18.7 /  33.2    +6.7 [+4.6, +9.0]
+2) LADDER: spatial CV gain from adding braking [95% spatial block bootstrap]
+   --- all crashes: 9,834 segments, 13,647 crashes
+   over exposure + class
+      harsh-braking rate            -3.0 [-4.6, -1.6]
+      harsh-brake count             +6.3 [-2.9, +15.8]
+      own braking (obs/exp)         -2.1 [-4.4, +0.1]
+      braking weights PHL         +350.6 [+252.6, +452.7]
+      braking weights ATL         +369.8 [+260.8, +484.8]
+      braking weights ATL+MEM     +274.0 [+187.4, +366.0]
+   over + signal   (road features alone gained +331.1 on the step before)
+      harsh-braking rate            +3.5 [-5.1, +13.2]
+      harsh-brake count             +4.0 [-4.0, +12.3]
+      own braking (obs/exp)         -2.6 [-5.9, +0.4]
+      braking weights PHL          +32.2 [+9.1, +56.6]
+      braking weights ATL          +41.3 [+7.1, +77.1]
+      braking weights ATL+MEM      +15.5 [+0.6, +30.2]
+   over + signal + junction   (road features alone gained +26.0 on the step before)
+      harsh-braking rate            +4.4 [-5.0, +15.4]
+      harsh-brake count             +3.7 [-3.9, +11.8]
+      own braking (obs/exp)         -2.6 [-5.8, +0.3]
+      braking weights PHL          +21.4 [+1.0, +41.4]
+      braking weights ATL          +30.2 [+2.1, +60.2]
+      braking weights ATL+MEM       +6.5 [-3.1, +16.3]
+   over + all features   (road features alone gained +30.9 on the step before)
+      harsh-braking rate            +3.6 [-5.0, +12.9]
+      harsh-brake count             +3.1 [-4.4, +10.9]
+      own braking (obs/exp)         -1.9 [-6.3, +2.5]
+   --- conflict crashes (rear-end, angle, sideswipe): 9,834 segments, 9,608 crashes
+   over exposure + class
+      harsh-braking rate            -2.0 [-4.3, +0.2]
+      harsh-brake count             +6.8 [-3.1, +17.0]
+      own braking (obs/exp)         -2.6 [-4.3, -1.1]
+      braking weights PHL         +333.3 [+240.7, +431.2]
+      braking weights ATL         +351.6 [+250.9, +459.6]
+      braking weights ATL+MEM     +252.5 [+172.2, +338.8]
+   over + signal   (road features alone gained +308.9 on the step before)
+      harsh-braking rate            +4.3 [-4.6, +13.7]
+      harsh-brake count             +5.8 [-4.0, +15.9]
+      own braking (obs/exp)         -2.0 [-7.6, +3.0]
+      braking weights PHL          +34.1 [+9.9, +59.2]
+      braking weights ATL          +44.0 [+10.0, +79.0]
+      braking weights ATL+MEM      +12.9 [-0.6, +27.3]
+   over + signal + junction   (road features alone gained +40.2 on the step before)
+      harsh-braking rate            +5.3 [-4.5, +16.4]
+      harsh-brake count             +5.3 [-3.8, +15.0]
+      own braking (obs/exp)         -2.0 [-7.7, +2.9]
+      braking weights PHL          +16.5 [-0.4, +33.4]
+      braking weights ATL          +27.7 [+2.8, +54.5]
+      braking weights ATL+MEM       +2.1 [-4.1, +7.9]
+   over + all features   (road features alone gained +24.9 on the step before)
+      harsh-braking rate            +4.9 [-4.3, +14.3]
+      harsh-brake count             +4.1 [-4.4, +12.7]
+      own braking (obs/exp)         -1.5 [-7.3, +4.2]
+   --- segments WITHOUT a signal: 5,569 segments, 3,649 crashes
+   over exposure + class
+      harsh-braking rate            +1.5 [-5.8, +8.9]
+      harsh-brake count             +1.8 [-5.6, +8.9]
+      own braking (obs/exp)         -2.5 [-4.9, -0.4]
+      braking weights PHL          +25.0 [+2.1, +49.2]
+      braking weights ATL          +26.3 [+2.2, +52.5]
+      braking weights ATL+MEM      +17.8 [-3.5, +40.2]
+   over + signal   (road features alone gained +0.0 on the step before)
+      harsh-braking rate            +1.5 [-5.8, +8.9]
+      harsh-brake count             +1.8 [-5.6, +8.9]
+      own braking (obs/exp)         -2.5 [-4.9, -0.4]
+      braking weights PHL          +25.0 [+2.1, +49.2]
+      braking weights ATL          +26.3 [+2.2, +52.5]
+      braking weights ATL+MEM      +17.8 [-3.5, +40.2]
+   over + signal + junction   (road features alone gained +8.6 on the step before)
+      harsh-braking rate            +2.0 [-5.7, +9.9]
+      harsh-brake count             +1.3 [-5.3, +7.9]
+      own braking (obs/exp)         -2.6 [-4.5, -0.7]
+      braking weights PHL          +18.9 [-3.0, +41.9]
+      braking weights ATL          +19.0 [-1.2, +41.6]
+      braking weights ATL+MEM      +11.6 [-6.6, +30.3]
+   over + all features   (road features alone gained +11.9 on the step before)
+      harsh-braking rate            +4.1 [-4.3, +12.8]
+      harsh-brake count             +2.6 [-4.8, +10.1]
+      own braking (obs/exp)         -1.7 [-5.2, +1.6]
+   --- well-driven segments (2 km, 3 drivers): 326 segments, 1,616 crashes
+   over exposure + class
+      harsh-braking rate            +0.3 [-8.7, +7.4]
+      harsh-brake count             +5.3 [-2.1, +12.8]
+      own braking (obs/exp)         +0.4 [-4.7, +5.1]
+      braking weights PHL           +5.2 [-4.0, +14.3]
+      braking weights ATL           +2.1 [-6.6, +9.7]
+      braking weights ATL+MEM       +4.5 [-2.9, +11.6]
+   over + signal   (road features alone gained -0.6 on the step before)
+      harsh-braking rate            -0.9 [-8.8, +5.3]
+      harsh-brake count             +4.0 [-2.9, +11.1]
+      own braking (obs/exp)         +0.7 [-6.7, +6.9]
+      braking weights PHL           +1.6 [-3.1, +6.6]
+      braking weights ATL           +2.7 [-2.1, +7.7]
+      braking weights ATL+MEM       +0.6 [-3.4, +4.6]
+   over + signal + junction   (road features alone gained -3.0 on the step before)
+      harsh-braking rate            +0.3 [-7.1, +6.5]
+      harsh-brake count             +4.6 [-2.0, +11.6]
+      own braking (obs/exp)         +0.7 [-6.4, +6.5]
+      braking weights PHL           +2.2 [-2.6, +7.2]
+      braking weights ATL           +2.6 [-1.7, +7.3]
+      braking weights ATL+MEM       +0.6 [-2.9, +4.0]
+   over + all features   (road features alone gained +20.4 on the step before)
+      harsh-braking rate            -1.9 [-8.4, +3.2]
+      harsh-brake count             +1.4 [-4.7, +7.8]
+      own braking (obs/exp)         -0.9 [-7.4, +4.7]
+3) THE SEGMENT'S OWN BRAKING, all road features held fixed (delta = 1: twice the braking, twice the crashes)
+   estimate delta +0.064 [-0.053, +0.165]
+   planted delta 0.00: found in   2.0% of 200 simulations, mean estimate +0.002 (sd 0.041)
+   planted delta 0.25: found in 100.0% of 200 simulations, mean estimate +0.336 (sd 0.046)
+   planted delta 0.50: found in 100.0% of 200 simulations, mean estimate +0.590 (sd 0.050)
+   planted delta 1.00: found in 100.0% of 200 simulations, mean estimate +0.995 (sd 0.068)
+
+===== brake_B: 9,834 segments without freeways and ramps (of 10,487), 13,647 crashes =====
+driving per segment: median 0.12 km, 1,144 harsh brakes, 92% of segments with none; spread of own braking: gamma variance 1.98
+1) NO CRASH DATA: % of crashes on the top 5 / 10 / 20% of road length; last column: signals minus this rule at 10%
+   signals per km                15.6 /  25.4 /  42.4
+   junction size per km          11.6 /  20.9 /  34.9    +4.4 [+2.4, +6.2]
+   short segments first          10.8 /  19.3 /  33.8    +6.1 [+3.8, +7.8]
+   AADT                           5.4 /  13.3 /  29.8   +12.0 [+8.6, +15.7]
+   harsh brakes per km of road    7.7 /  13.8 /  29.7   +11.5 [+8.6, +14.8]
+   harsh-braking rate             4.1 /   8.5 /  16.9   +16.9 [+13.6, +20.0]
+   AADT x braking PHL            10.0 /  20.7 /  36.4    +4.7 [+2.5, +7.0]
+   AADT x braking ATL            12.1 /  21.9 /  38.3    +3.5 [+1.2, +5.9]
+   AADT x braking ATL+MEM         9.4 /  19.0 /  34.4    +6.4 [+4.2, +8.6]
+2) LADDER: spatial CV gain from adding braking [95% spatial block bootstrap]
+   --- all crashes: 9,834 segments, 13,647 crashes
+   over exposure + class
+      harsh-braking rate            -2.4 [-4.8, -0.0]
+      harsh-brake count             +3.1 [-3.9, +10.1]
+      own braking (obs/exp)         -0.4 [-5.4, +4.1]
+      braking weights PHL         +351.6 [+254.3, +454.2]
+      braking weights ATL         +367.7 [+259.2, +480.9]
+      braking weights ATL+MEM     +276.3 [+188.8, +369.7]
+   over + signal   (road features alone gained +331.1 on the step before)
+      harsh-braking rate            +6.1 [-4.7, +18.1]
+      harsh-brake count             +0.7 [-4.1, +5.9]
+      own braking (obs/exp)         -2.2 [-3.8, -0.9]
+      braking weights PHL          +31.5 [+8.3, +54.9]
+      braking weights ATL          +39.0 [+6.7, +72.2]
+      braking weights ATL+MEM      +14.5 [+0.5, +28.6]
+   over + signal + junction   (road features alone gained +26.0 on the step before)
+      harsh-braking rate            +7.1 [-4.6, +20.1]
+      harsh-brake count             +0.6 [-4.0, +5.5]
+      own braking (obs/exp)         -2.2 [-3.8, -0.8]
+      braking weights PHL          +21.4 [+1.0, +40.8]
+      braking weights ATL          +30.4 [+3.0, +58.9]
+      braking weights ATL+MEM       +5.8 [-2.9, +14.9]
+   over + all features   (road features alone gained +30.9 on the step before)
+      harsh-braking rate            +5.9 [-4.5, +17.1]
+      harsh-brake count             +0.4 [-4.2, +5.3]
+      own braking (obs/exp)         -2.2 [-3.7, -0.8]
+   --- conflict crashes (rear-end, angle, sideswipe): 9,834 segments, 9,608 crashes
+   over exposure + class
+      harsh-braking rate            -1.2 [-5.0, +2.6]
+      harsh-brake count             +3.6 [-3.6, +11.0]
+      own braking (obs/exp)         -1.6 [-5.4, +1.8]
+      braking weights PHL         +333.8 [+242.2, +429.8]
+      braking weights ATL         +348.7 [+250.1, +454.1]
+      braking weights ATL+MEM     +254.5 [+173.9, +341.1]
+   over + signal   (road features alone gained +308.9 on the step before)
+      harsh-braking rate            +7.2 [-3.9, +19.1]
+      harsh-brake count             +1.3 [-4.5, +7.6]
+      own braking (obs/exp)         -2.9 [-5.4, -1.1]
+      braking weights PHL          +33.1 [+9.6, +57.9]
+      braking weights ATL          +41.1 [+10.2, +72.6]
+      braking weights ATL+MEM      +12.0 [-0.8, +25.4]
+   over + signal + junction   (road features alone gained +40.2 on the step before)
+      harsh-braking rate            +8.2 [-4.3, +21.6]
+      harsh-brake count             +1.1 [-4.6, +7.1]
+      own braking (obs/exp)         -3.0 [-5.8, -1.1]
+      braking weights PHL          +16.4 [-0.5, +33.4]
+      braking weights ATL          +27.2 [+3.8, +52.5]
+      braking weights ATL+MEM       +1.7 [-3.8, +7.0]
+   over + all features   (road features alone gained +24.9 on the step before)
+      harsh-braking rate            +7.3 [-3.6, +19.0]
+      harsh-brake count             +0.6 [-4.6, +6.0]
+      own braking (obs/exp)         -2.6 [-5.2, -0.4]
+   --- segments WITHOUT a signal: 5,569 segments, 3,649 crashes
+   over exposure + class
+      harsh-braking rate            +3.2 [-5.5, +12.0]
+      harsh-brake count             +0.4 [-4.4, +5.5]
+      own braking (obs/exp)         -1.9 [-4.0, -0.6]
+      braking weights PHL          +24.5 [+1.6, +48.5]
+      braking weights ATL          +26.1 [+2.7, +51.1]
+      braking weights ATL+MEM      +17.0 [-3.9, +38.8]
+   over + signal   (road features alone gained +0.0 on the step before)
+      harsh-braking rate            +3.2 [-5.5, +12.0]
+      harsh-brake count             +0.4 [-4.4, +5.5]
+      own braking (obs/exp)         -1.9 [-4.0, -0.6]
+      braking weights PHL          +24.5 [+1.6, +48.5]
+      braking weights ATL          +26.1 [+2.7, +51.1]
+      braking weights ATL+MEM      +17.0 [-3.9, +38.8]
+   over + signal + junction   (road features alone gained +8.6 on the step before)
+      harsh-braking rate            +3.7 [-5.4, +13.1]
+      harsh-brake count             +0.0 [-4.3, +4.5]
+      own braking (obs/exp)         -1.8 [-4.3, -0.3]
+      braking weights PHL          +18.7 [-2.7, +41.3]
+      braking weights ATL          +19.8 [-0.4, +42.1]
+      braking weights ATL+MEM      +10.8 [-6.8, +28.9]
+   over + all features   (road features alone gained +11.9 on the step before)
+      harsh-braking rate            +6.1 [-3.8, +16.2]
+      harsh-brake count             +0.6 [-4.6, +6.0]
+      own braking (obs/exp)         -1.9 [-3.4, -0.7]
+   --- well-driven segments (2 km, 3 drivers): 326 segments, 1,616 crashes
+   over exposure + class
+      harsh-braking rate            -1.5 [-6.2, +2.1]
+      harsh-brake count             +2.3 [-4.4, +8.7]
+      own braking (obs/exp)         -1.8 [-4.1, +0.2]
+      braking weights PHL           +3.2 [-5.8, +11.1]
+      braking weights ATL           +4.5 [-6.0, +14.4]
+      braking weights ATL+MEM       +4.2 [-3.2, +11.1]
+   over + signal   (road features alone gained -0.6 on the step before)
+      harsh-braking rate            -1.6 [-4.3, +0.1]
+      harsh-brake count             -0.5 [-4.9, +3.4]
+      own braking (obs/exp)         -2.1 [-5.2, +0.3]
+      braking weights PHL           +1.3 [-3.1, +5.7]
+      braking weights ATL           +2.8 [-2.1, +8.2]
+      braking weights ATL+MEM       +1.2 [-2.9, +5.4]
+   over + signal + junction   (road features alone gained -3.0 on the step before)
+      harsh-braking rate            -1.3 [-3.7, +0.6]
+      harsh-brake count             -0.1 [-5.1, +4.0]
+      own braking (obs/exp)         -1.0 [-4.3, +1.8]
+      braking weights PHL           +0.9 [-3.1, +4.8]
+      braking weights ATL           +1.8 [-2.2, +5.8]
+      braking weights ATL+MEM       +1.1 [-2.6, +4.7]
+   over + all features   (road features alone gained +20.4 on the step before)
+      harsh-braking rate            -2.0 [-5.2, +0.3]
+      harsh-brake count             -1.6 [-5.7, +2.1]
+      own braking (obs/exp)         -2.1 [-6.0, +0.8]
+3) THE SEGMENT'S OWN BRAKING, all road features held fixed (delta = 1: twice the braking, twice the crashes)
+   estimate delta +0.014 [-0.102, +0.124]
+   planted delta 0.00: found in   2.0% of 200 simulations, mean estimate -0.002 (sd 0.048)
+   planted delta 0.25: found in 100.0% of 200 simulations, mean estimate +0.346 (sd 0.052)
+   planted delta 0.50: found in 100.0% of 200 simulations, mean estimate +0.591 (sd 0.057)
+   planted delta 1.00: found in 100.0% of 200 simulations, mean estimate +1.001 (sd 0.069)
+
+READING RULES (definition A, definition B)
+   R1 signals beat braking maps: [True, True] -> HOLDS
+   R3 braking weights add beyond signal + junction: [True, True] -> HOLDS
+   R2 enough power AND own effect below 0.5: [True, True] -> HOLDS

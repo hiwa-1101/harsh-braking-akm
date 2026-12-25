@@ -1,0 +1,37 @@
+CHECK 199 - does harsh braking describe the driver better than the place? (exploratory, no crash data)
+
+===== definition A (100 random splits; averages) =====
+   PHILADELPHIA: 100 drivers, 9,858 harsh brakes
+      DRIVER on unseen roads     rank correlation: adjusted 0.88, raw 0.86, raw score against adjusted 0.76 | top 10% again in top 10%: 83% | 100 drivers
+      SEGMENT with other drivers rank correlation: adjusted 0.24, raw 0.48 | top 10% again in top 10%: 23% | 2,964 segments with 1 km in both groups, 0.49 brakes each
+      braking on unseen roads explained by the driver score: adjusted 82.3%, raw 45.9%; gain from adjusting +36.4 points [+25.5, +53.6]
+   ATLANTA: 100 drivers, 8,593 harsh brakes
+      DRIVER on unseen roads     rank correlation: adjusted 0.87, raw 0.84, raw score against adjusted 0.74 | top 10% again in top 10%: 42% | 100 drivers
+      SEGMENT with other drivers rank correlation: adjusted 0.24, raw 0.55 | top 10% again in top 10%: 22% | 2,419 segments with 1 km in both groups, 0.37 brakes each
+      braking on unseen roads explained by the driver score: adjusted 74.6%, raw 32.3%; gain from adjusting +42.7 points [+29.1, +59.4]
+   MEMPHIS: 80 drivers, 5,588 harsh brakes
+      DRIVER on unseen roads     rank correlation: adjusted 0.86, raw 0.81, raw score against adjusted 0.74 | top 10% again in top 10%: 67% | 80 drivers
+      SEGMENT with other drivers rank correlation: adjusted 0.30, raw 0.56 | top 10% again in top 10%: 26% | 2,640 segments with 1 km in both groups, 0.37 brakes each
+      braking on unseen roads explained by the driver score: adjusted 75.5%, raw 46.4%; gain from adjusting +29.1 points [+20.7, +40.2]
+   ALL THREE CITIES: gain from adjusting +36.3 points [+29.8, +45.0], 280 drivers, positive in 3 of 3 cities
+
+===== definition B (100 random splits; averages) =====
+   PHILADELPHIA: 100 drivers, 8,548 harsh brakes
+      DRIVER on unseen roads     rank correlation: adjusted 0.85, raw 0.83, raw score against adjusted 0.69 | top 10% again in top 10%: 75% | 100 drivers
+      SEGMENT with other drivers rank correlation: adjusted 0.24, raw 0.48 | top 10% again in top 10%: 24% | 2,964 segments with 1 km in both groups, 0.42 brakes each
+      braking on unseen roads explained by the driver score: adjusted 75.3%, raw 28.2%; gain from adjusting +47.1 points [+33.3, +67.1]
+   ATLANTA: 100 drivers, 8,071 harsh brakes
+      DRIVER on unseen roads     rank correlation: adjusted 0.86, raw 0.81, raw score against adjusted 0.70 | top 10% again in top 10%: 53% | 100 drivers
+      SEGMENT with other drivers rank correlation: adjusted 0.25, raw 0.56 | top 10% again in top 10%: 26% | 2,419 segments with 1 km in both groups, 0.33 brakes each
+      braking on unseen roads explained by the driver score: adjusted 72.9%, raw 25.0%; gain from adjusting +48.2 points [+32.9, +69.3]
+   MEMPHIS: 80 drivers, 4,957 harsh brakes
+      DRIVER on unseen roads     rank correlation: adjusted 0.85, raw 0.79, raw score against adjusted 0.71 | top 10% again in top 10%: 60% | 80 drivers
+      SEGMENT with other drivers rank correlation: adjusted 0.30, raw 0.56 | top 10% again in top 10%: 28% | 2,640 segments with 1 km in both groups, 0.33 brakes each
+      braking on unseen roads explained by the driver score: adjusted 69.1%, raw 33.4%; gain from adjusting +35.5 points [+24.7, +49.4]
+   ALL THREE CITIES: gain from adjusting +44.4 points [+36.2, +54.7], 280 drivers, positive in 3 of 3 cities
+
+READING RULES (definition A, definition B)
+   D1 a driver score travels to unseen roads: [True, True] -> HOLDS
+   D2 adjusting for roads improves the driver score: [True, True] -> HOLDS
+   D3 driver, not place: [True, True] -> HOLDS
+finished in 0 min

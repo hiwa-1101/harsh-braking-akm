@@ -1,0 +1,175 @@
+CHECK 178 - braking as a teacher for a crash model (exploratory, development data only)
+
+===== brake_A =====
+1) TEACHERS (braking data only)
+   road-only  philadelphia  converged True | max gradient 0.0103 | 1.5 min
+   two-way    philadelphia  converged True | max gradient 0.0194 | 3.3 min
+   road-only  atlanta       converged True | max gradient 0.0514 | 1.9 min
+   road-only  memphis       converged True | max gradient 0.0157 | 0.7 min
+2) SPATIAL CROSS-VALIDATION: 10,487 segments, 14,046 crashes; gain over C0 (mean of 5 splits, sd)
+   M1 (paper)                     +374.6 (sd 9.9)
+   M1full (all features)          +396.8 (sd 9.6)   = 100%
+   road-only PHL                  +360.2 (sd 6.6)   = 91%
+   two-way PHL                    +348.1 (sd 6.5)   = 88%
+   GLM PHL                        +359.0 (sd 6.5)   = 90%
+   road-only ATL                  +371.1 (sd 7.1)   = 94%
+   GLM ATL                        +378.3 (sd 6.1)   = 95%
+   road-only MEM                  +181.8 (sd 5.4)   = 46%
+   GLM MEM                        +170.5 (sd 5.4)   = 43%
+   road-only ATL+MEM              +283.1 (sd 5.9)   = 71%
+   GLM ATL+MEM                    +285.2 (sd 5.5)   = 72%
+   control: driving volume         +20.7 (sd 1.4)   = 5%
+   control: signal_any only       +337.6 (sd 3.3)   = 85%
+   control: deg_sum only          +162.7 (sd 3.0)   = 41%
+   2b) gain over C0 + traffic signal (added AFTER seeing the first definition-A output; not part of the GO rule)
+   M1full (all features)           +59.2 (sd 6.4)
+   road-only PHL                   +35.2 (sd 2.0)
+   two-way PHL                     +30.1 (sd 1.7)
+   GLM PHL                         +33.0 (sd 2.0)
+   road-only ATL                   +36.6 (sd 2.8)
+   GLM ATL                         +38.5 (sd 2.9)
+   road-only MEM                    +7.6 (sd 1.7)
+   GLM MEM                          +3.7 (sd 1.8)
+   road-only ATL+MEM               +17.7 (sd 1.5)
+   GLM ATL+MEM                     +12.8 (sd 1.4)
+   control: driving volume          +0.7 (sd 0.7)
+   control: deg_sum only           +20.6 (sd 2.5)
+   random weights (100 draws, split 1): median +37.3, 95th percentile +214.6, max +284.4
+   for comparison on split 1: road-only ATL+MEM +275.8, road-only PHL +350.8
+3) NO CRASH DATA AT ALL: share of crashes on the top 5 / 10 / 20% of road length; Spearman with crash counts
+   AADT only                      0.2 /   0.5 /  13.2   rho 0.234
+   AADT x road-only PHL          11.1 /  22.3 /  39.5   rho 0.247
+   AADT x two-way PHL            11.2 /  22.6 /  39.4   rho 0.247
+   AADT x GLM PHL                11.0 /  22.0 /  39.1   rho 0.245
+   AADT x road-only ATL          12.2 /  22.8 /  41.2   rho 0.236
+   AADT x GLM ATL                10.8 /  20.9 /  38.9   rho 0.211
+   AADT x road-only MEM           8.5 /  16.3 /  31.9   rho 0.201
+   AADT x GLM MEM                 7.1 /  14.8 /  30.1   rho 0.172
+   AADT x road-only ATL+MEM      10.5 /  20.7 /  37.1   rho 0.225
+   AADT x GLM ATL+MEM             8.8 /  18.4 /  35.1   rho 0.197
+   control: AADT x drv. volume    0.1 /   0.9 /   9.1   rho 0.345
+   M1full (uses crashes, CV)     21.8 /  34.4 /  54.0   rho 0.474
+4) GO RULE brake_A: >= 50% of M1full YES | above random 95% YES | beats AADT without crashes YES
+5) WEIGHTS per Philadelphia sd
+                  two-way PHL  road-only PHL  GLM PHL  road-only ATL  road-only MEM
+trunk                   0.225          0.173    0.117          0.307          0.166
+primary                 0.373          0.315    0.217          0.485          0.190
+secondary               0.051          0.031    0.007          0.042         -0.007
+tertiary                0.123          0.120    0.099          0.127          0.114
+residential             0.237          0.225    0.216          0.240          0.208
+unclassified            0.028          0.025    0.018          0.042          0.012
+link                    0.085          0.093    0.097          0.152          0.144
+other                   0.051          0.020   -0.007          0.033         -0.046
+log_length             -0.297         -0.296   -0.327         -0.326         -0.461
+aadt_missing            0.097          0.118    0.106          0.120          0.055
+log_aadt               -0.057         -0.053   -0.075         -0.038         -0.090
+major_road             -0.367         -0.318   -0.258         -0.486         -0.283
+signal_any              0.393          0.379    0.376          0.344          0.397
+stop_any                0.188          0.167    0.179          0.028          0.577
+giveway_any             0.030          0.017    0.008         -0.016         -0.132
+crossing_any            0.052          0.055    0.045          0.082          0.096
+rail_any                0.015          0.020    0.019          0.087          0.065
+log_signals            -0.011          0.006    0.036         -0.005          0.145
+log_crossings          -0.040          0.008   -0.012         -0.064         -0.189
+deg_max                 0.121          0.112    0.120          0.054          0.150
+deg_sum                 0.013          0.027    0.028          0.045          0.113
+log_sinuosity          -0.029         -0.028   -0.022          0.007          0.016
+maxspeed_missing        0.063          0.076    0.051          0.060          0.095
+maxspeed               -0.058         -0.060   -0.064         -0.061         -0.141
+lanes_missing           0.005          0.012    0.011         -0.020          0.070
+lanes                   0.102          0.116    0.103          0.146          0.078
+   correlation of the weights between teachers
+               two-way PHL  road-only PHL  GLM PHL  road-only ATL  road-only MEM
+two-way PHL           1.00           0.99     0.96           0.95           0.82
+road-only PHL         0.99           1.00     0.98           0.94           0.83
+GLM PHL               0.96           0.98     1.00           0.89           0.88
+road-only ATL         0.95           0.94     0.89           1.00           0.70
+road-only MEM         0.82           0.83     0.88           0.70           1.00
+
+===== brake_B =====
+1) TEACHERS (braking data only)
+   road-only  philadelphia  converged True | max gradient 0.0935 | 1.4 min
+   two-way    philadelphia  converged True | max gradient 0.0368 | 3.1 min
+   road-only  atlanta       converged True | max gradient 0.0284 | 1.9 min
+   road-only  memphis       converged True | max gradient 0.0319 | 0.7 min
+2) SPATIAL CROSS-VALIDATION: 10,487 segments, 14,046 crashes; gain over C0 (mean of 5 splits, sd)
+   M1 (paper)                     +374.6 (sd 9.9)
+   M1full (all features)          +396.8 (sd 9.6)   = 100%
+   road-only PHL                  +362.9 (sd 6.4)   = 91%
+   two-way PHL                    +355.8 (sd 6.2)   = 90%
+   GLM PHL                        +359.8 (sd 6.3)   = 91%
+   road-only ATL                  +370.7 (sd 6.5)   = 93%
+   GLM ATL                        +378.9 (sd 5.7)   = 95%
+   road-only MEM                  +190.3 (sd 5.3)   = 48%
+   GLM MEM                        +189.9 (sd 5.2)   = 48%
+   road-only ATL+MEM              +285.2 (sd 5.6)   = 72%
+   GLM ATL+MEM                    +293.2 (sd 5.3)   = 74%
+   control: driving volume         +20.7 (sd 1.4)   = 5%
+   control: signal_any only       +337.6 (sd 3.3)   = 85%
+   control: deg_sum only          +162.7 (sd 3.0)   = 41%
+   2b) gain over C0 + traffic signal (added AFTER seeing the first definition-A output; not part of the GO rule)
+   M1full (all features)           +59.2 (sd 6.4)
+   road-only PHL                   +35.5 (sd 1.8)
+   two-way PHL                     +33.3 (sd 1.6)
+   GLM PHL                         +33.2 (sd 1.7)
+   road-only ATL                   +35.7 (sd 2.5)
+   GLM ATL                         +39.3 (sd 2.6)
+   road-only MEM                    +7.3 (sd 1.6)
+   GLM MEM                          +4.8 (sd 1.7)
+   road-only ATL+MEM               +16.6 (sd 1.4)
+   GLM ATL+MEM                     +13.9 (sd 1.3)
+   control: driving volume          +0.7 (sd 0.7)
+   control: deg_sum only           +20.6 (sd 2.5)
+   random weights (100 draws, split 1): median +40.5, 95th percentile +203.0, max +281.2
+   for comparison on split 1: road-only ATL+MEM +278.0, road-only PHL +354.0
+3) NO CRASH DATA AT ALL: share of crashes on the top 5 / 10 / 20% of road length; Spearman with crash counts
+   AADT only                      0.2 /   0.5 /  13.2   rho 0.234
+   AADT x road-only PHL          11.4 /  22.9 /  40.5   rho 0.255
+   AADT x two-way PHL            11.9 /  22.8 /  40.9   rho 0.251
+   AADT x GLM PHL                11.8 /  22.7 /  40.6   rho 0.254
+   AADT x road-only ATL          13.0 /  23.4 /  41.5   rho 0.245
+   AADT x GLM ATL                11.3 /  21.4 /  39.7   rho 0.218
+   AADT x road-only MEM           9.0 /  17.5 /  32.9   rho 0.215
+   AADT x GLM MEM                 8.5 /  16.9 /  33.1   rho 0.195
+   AADT x road-only ATL+MEM      10.7 /  21.0 /  38.4   rho 0.237
+   AADT x GLM ATL+MEM             9.8 /  19.3 /  37.0   rho 0.213
+   control: AADT x drv. volume    0.1 /   0.9 /   9.1   rho 0.345
+   M1full (uses crashes, CV)     21.8 /  34.4 /  54.0   rho 0.474
+4) GO RULE brake_B: >= 50% of M1full YES | above random 95% YES | beats AADT without crashes YES
+5) WEIGHTS per Philadelphia sd
+                  two-way PHL  road-only PHL  GLM PHL  road-only ATL  road-only MEM
+trunk                   0.233          0.193    0.154          0.319          0.192
+primary                 0.380          0.356    0.277          0.514          0.215
+secondary               0.062          0.045    0.028          0.063          0.005
+tertiary                0.137          0.128    0.115          0.138          0.106
+residential             0.253          0.257    0.256          0.243          0.170
+unclassified            0.018          0.014    0.009          0.034          0.023
+link                    0.110          0.113    0.106          0.172          0.150
+other                   0.023          0.006   -0.022          0.001         -0.025
+log_length             -0.322         -0.318   -0.340         -0.350         -0.462
+aadt_missing            0.118          0.100    0.081          0.125          0.064
+log_aadt               -0.078         -0.071   -0.098         -0.048         -0.100
+major_road             -0.377         -0.347   -0.298         -0.499         -0.303
+signal_any              0.431          0.410    0.399          0.371          0.428
+stop_any                0.190          0.177    0.191          0.048          0.575
+giveway_any             0.030          0.021    0.015         -0.009         -0.155
+crossing_any            0.066          0.072    0.068          0.063          0.108
+rail_any                0.020          0.020    0.020          0.085          0.068
+log_signals            -0.015          0.014    0.048         -0.009          0.137
+log_crossings          -0.065         -0.040   -0.078         -0.056         -0.174
+deg_max                 0.126          0.119    0.117          0.075          0.138
+deg_sum                 0.019          0.026    0.038          0.028          0.131
+log_sinuosity          -0.036         -0.035   -0.024          0.010         -0.006
+maxspeed_missing        0.057          0.071    0.053          0.055          0.079
+maxspeed               -0.044         -0.052   -0.056         -0.055         -0.140
+lanes_missing           0.005          0.011    0.009         -0.001          0.089
+lanes                   0.122          0.122    0.109          0.154          0.076
+   correlation of the weights between teachers
+               two-way PHL  road-only PHL  GLM PHL  road-only ATL  road-only MEM
+two-way PHL           1.00           1.00     0.98           0.96           0.83
+road-only PHL         1.00           1.00     0.99           0.96           0.84
+GLM PHL               0.98           0.99     1.00           0.92           0.89
+road-only ATL         0.96           0.96     0.92           1.00           0.73
+road-only MEM         0.83           0.84     0.89           0.73           1.00
+
+DECISION: GO (A True, B True)

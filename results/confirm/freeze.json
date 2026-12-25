@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-25 02:01:09 +0300",
+  "files": {
+    "D:\\hiwa\\IOT02\\results\\confirm\\frozen_philadelphia.csv": "1e1a29a07253767d0a564926f52c40a5e16399ab7eab9d608077ac771f98af6c",
+    "D:\\hiwa\\IOT02\\results\\confirm\\frozen_atlanta.csv": "9954deafa443d8c633fe9c8f517470e6b3670dab07f32c7916cce59e3b2999bb",
+    "D:\\hiwa\\IOT02\\results\\check178\\check178_weights.csv": "28a1e0308a25c7478f53fed533e00f5710ea9f3fe83a7e64d2f29f457eb704a8",
+    "D:\\hiwa\\IOT02\\results\\step1\\philadelphia_segment_crashes_dev.csv": "c168c944ea21aaca89e2ab340e33a7e06cfd1d383a2b73af01e78e23b8f979b0",
+    "D:\\hiwa\\IOT02\\confirm_test.py": "6936f3a605e2f1b531610c037c4ab1cc4e628939112c04535a82f868554b4fc1",
+    "D:\\hiwa\\IOT02\\check178_teacher.py": "a5ecfdc62d4d59c76ddd3877cde89c8bbe529e1b79f5df21555af3be370eb288",
+    "D:\\hiwa\\IOT02\\check180_audit.py": "5b8a5837409f87cbebe04af3e8c6d38f585a32f38495d537f98e268b8be8b40e",
+    "D:\\hiwa\\IOT02\\step3a_dev_select.py": "2f431dacc6008d3fcf00f2e11db8cb54d43a51d55049e7893eaebeabd9f33195",
+    "D:\\hiwa\\IOT02\\eval\\crashmodel.py": "fcdf19cd729f1070b585a317a542fc044fd3e7818b1505b8e09457b2a3b5726d",
+    "D:\\hiwa\\IOT02\\data\\network.py": "abc72803cd1421e7262738c924cdd82cc08bbab8cff0757fc1037b91e566e633",
+    "D:\\hiwa\\IOT02\\features\\segments.py": "a49ff52676d79f91754600d69f61dca387636f3c94801f667a642f60de465800"
+  }
+}

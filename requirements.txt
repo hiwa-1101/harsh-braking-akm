@@ -16,3 +16,5 @@ kagglehub
 # PyTorch: install the build that matches your machine from https://pytorch.org
 # (the GNN prior and interaction models were run on an NVIDIA RTX 4080 with CUDA)
 torch
+
+py7zr

@@ -1,0 +1,104 @@
+CHECK 180 - data audit and strong baselines (exploratory, development data only)
+
+1a) DRIVEN CITY SEGMENTS BY ROAD CLASS (crashes 2016-2019 matched within 20 m)
+              segments      km  aadt_known  aadt_median  signal_share  crashes  crashes_per_km
+cls                                                                                           
+link               553  120.84        0.94      15675.0          0.33    232.0            1.92
+motorway           164  135.57        0.99     111652.0          0.22    182.0            1.34
+other             2100  125.86        0.62      16405.0          0.11    269.0            2.14
+primary           3409  258.90        1.00      17984.0          0.56   6415.0           24.78
+residential       3407  354.65        0.25      13420.0          0.29   1947.0            5.49
+secondary         1691  129.48        0.97      11916.0          0.51   2422.0           18.71
+tertiary          1715  144.35        0.74       9958.0          0.46   1972.0           13.66
+trunk              979  108.25        1.00      27034.0          0.55   2591.0           23.94
+unclassified        72   11.76        0.43      23280.0          0.42     62.0            5.27
+
+1b) SMALL STREETS THAT RECEIVED FREEWAY TRAFFIC (HPMS functional system 1 or 2 on a non-freeway street)
+   235 segments, 21.6 km, median AADT 95,572, crashes 121
+   motorway segments with a freeway HPMS record: 161 of 164
+
+1c) ROAD LENGTH SORTED BY AADT (known AADT only), ten equal parts
+      aadt_min  aadt_max  segments     km  motorway_share  crashes  crashes_per_km
+part                                                                              
+1     111652.0  219752.0       192  92.32            0.43     58.0            0.63
+2      46036.0  111652.0       307  93.67            0.21    841.0            8.98
+3      28459.0   46036.0      1084  93.23            0.00   2260.0           24.24
+4      23319.0   28459.0      1276  93.22            0.00   2112.0           22.65
+5      18222.0   23319.0      1223  93.03            0.00   1890.0           20.32
+6      14866.0   18222.0      1327  93.17            0.00   1700.0           18.25
+7      12473.0   14866.0      1406  93.13            0.00   1648.0           17.70
+8       9458.0   12473.0      1360  93.17            0.00   1602.0           17.19
+9       6639.0    9458.0      1035  93.13            0.00   1142.0           12.26
+10       204.0    6619.0       923  93.14            0.00    881.0            9.46
+
+1d) RAW CRASH POINTS 2016-2019 AND THE FULL ROAD NETWORK
+   37,486 crashes | distance to the nearest road, median 2.1 m, 90th percentile 6.1 m
+              crashes  median_dist_m  within_20m  on_driven_segment
+cls                                                                
+link              288           1.83        1.00               0.82
+motorway          231           1.73        1.00               1.00
+other             764           2.37        0.98               0.38
+primary          9211           2.37        1.00               0.71
+residential     12137           2.04        0.94               0.16
+secondary        5443           2.03        0.97               0.46
+tertiary         6439           1.92        0.97               0.32
+trunk            2839           2.02        1.00               0.97
+unclassified      134           2.13        1.00               0.48
+
+===== brake_A: 10,487 segments, 14,046 crashes =====
+2) NO CRASH DATA: share of crashes on the top 5 / 10 / 20% of road length
+   (all segments | without motorway, trunk and ramps)
+   AADT                         0.2 /   0.5 /  13.2   |    5.9 /  15.8 /  33.1
+   short segments first        12.5 /  23.1 /  38.5   |   11.2 /  20.1 /  34.5
+   signals per km              16.9 /  28.5 /  48.9   |   15.6 /  24.9 /  42.5
+   signal, then AADT            5.5 /  17.2 /  39.1   |   11.2 /  20.5 /  36.3
+   junction size per km        14.1 /  24.3 /  40.1   |   12.3 /  21.6 /  36.0
+   braking PHL                 10.3 /  19.8 /  36.9   |    8.9 /  16.9 /  33.3
+   AADT x braking PHL          11.1 /  22.3 /  39.5   |    9.5 /  19.4 /  34.6
+   braking ATL                 12.1 /  21.3 /  38.8   |   11.9 /  19.8 /  36.2
+   AADT x braking ATL          12.2 /  22.8 /  41.2   |   10.7 /  21.3 /  36.1
+   braking MEM                  8.3 /  14.8 /  28.4   |    5.8 /  12.9 /  22.8
+   AADT x braking MEM           8.5 /  16.3 /  31.9   |    7.0 /  13.5 /  25.3
+   braking ATL+MEM             10.0 /  17.1 /  32.9   |    9.0 /  16.1 /  28.5
+   AADT x braking ATL+MEM      10.5 /  20.7 /  37.1   |    8.4 /  17.5 /  32.0
+3) WHAT THE TEACHER ADDS BEYOND SIMPLE RULES (spatial CV gain, 95% spatial block bootstrap, 2,000 draws)
+   over C0 + signal                  | road-only PHL        +32.9 [+10.1, +57.8]
+   over C0 + signal                  | two-way PHL          +27.8 [+7.6, +49.3]
+   over C0 + signal                  | road-only ATL        +36.4 [+3.6, +68.0]
+   over C0 + signal                  | road-only MEM         +7.0 [-2.9, +18.2]
+   over C0 + signal                  | road-only ATL+MEM    +15.9 [+0.3, +32.4]
+   over C0 + signal + junction size  | road-only PHL        +23.2 [+3.8, +43.7]
+   over C0 + signal + junction size  | two-way PHL          +20.5 [+2.6, +40.1]
+   over C0 + signal + junction size  | road-only ATL        +26.9 [-0.8, +54.2]
+   over C0 + signal + junction size  | road-only MEM         +1.8 [-3.3, +8.0]
+   over C0 + signal + junction size  | road-only ATL+MEM     +7.5 [-2.5, +18.7]
+
+===== brake_B: 10,487 segments, 14,046 crashes =====
+2) NO CRASH DATA: share of crashes on the top 5 / 10 / 20% of road length
+   (all segments | without motorway, trunk and ramps)
+   AADT                         0.2 /   0.5 /  13.2   |    5.9 /  15.8 /  33.1
+   short segments first        12.5 /  23.1 /  38.5   |   11.2 /  20.1 /  34.5
+   signals per km              16.9 /  28.5 /  48.9   |   15.6 /  24.9 /  42.5
+   signal, then AADT            5.5 /  17.2 /  39.1   |   11.2 /  20.5 /  36.3
+   junction size per km        14.1 /  24.3 /  40.1   |   12.3 /  21.6 /  36.0
+   braking PHL                 10.3 /  20.1 /  38.1   |    9.8 /  17.6 /  34.9
+   AADT x braking PHL          11.4 /  22.9 /  40.5   |    9.9 /  20.1 /  35.2
+   braking ATL                 12.5 /  22.0 /  39.5   |   12.2 /  20.3 /  37.0
+   AADT x braking ATL          13.0 /  23.4 /  41.5   |   11.7 /  21.6 /  36.9
+   braking MEM                  8.5 /  15.7 /  29.3   |    5.9 /  13.7 /  24.1
+   AADT x braking MEM           9.0 /  17.5 /  32.9   |    7.4 /  14.5 /  26.8
+   braking ATL+MEM             10.1 /  18.4 /  34.5   |    9.5 /  16.6 /  30.2
+   AADT x braking ATL+MEM      10.7 /  21.0 /  38.4   |    8.8 /  18.2 /  33.1
+3) WHAT THE TEACHER ADDS BEYOND SIMPLE RULES (spatial CV gain, 95% spatial block bootstrap, 2,000 draws)
+   over C0 + signal                  | road-only PHL        +33.1 [+10.2, +57.3]
+   over C0 + signal                  | two-way PHL          +30.7 [+8.8, +54.0]
+   over C0 + signal                  | road-only ATL        +35.0 [+4.3, +65.3]
+   over C0 + signal                  | road-only MEM         +6.6 [-3.2, +17.5]
+   over C0 + signal                  | road-only ATL+MEM    +14.8 [-0.1, +30.8]
+   over C0 + signal + junction size  | road-only PHL        +23.8 [+3.9, +45.4]
+   over C0 + signal + junction size  | two-way PHL          +23.3 [+3.1, +45.2]
+   over C0 + signal + junction size  | road-only ATL        +27.7 [+1.0, +55.2]
+   over C0 + signal + junction size  | road-only MEM         +1.4 [-3.3, +6.9]
+   over C0 + signal + junction size  | road-only ATL+MEM     +6.8 [-2.9, +17.3]
+
+DONE

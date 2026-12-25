@@ -1,0 +1,57 @@
+POST HOC CHECK AFTER THE REGISTERED VED TEST (2026-12-25 15:02:39 +0300). The registered decisions do not change.
+
+===== 1. SAME ANALYSIS AGAIN =====
+   --- definition A
+   V1  score repeats on other roads and trips: 0.74 [0.69, 0.79] (335 cars); brakes per km repeats 0.67
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +25.5% [+20.9, +30.4]
+   V3  usual roads: error with the reference from other cities is +4.5% [+2.4, +6.7] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -176.7%; score x roads against the usual way, new roads +29.9% [+23.9, +35.2]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.68 (1,064 roads, 5.3 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.83 (1,064 roads, 16.0 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.89 (1,064 roads, 53.3 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.64 [0.58, 0.69] (335 cars); brakes per km repeats 0.57
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +12.3% [+8.9, +16.1]
+   V3  usual roads: error with the reference from other cities is +3.5% [+1.7, +5.3] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -115.0%; score x roads against the usual way, new roads +17.9% [+11.9, +23.8]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.57 (1,064 roads, 2.2 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.77 (1,064 roads, 6.6 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.87 (1,064 roads, 22.0 brakes per road and group)
+   lines equal to the registered report: 16 of 16
+
+===== 2. HARSH BRAKES PER KM =====
+   philadelphia  A 0.096   B 0.083   (105,171 km)
+   atlanta       A 0.083   B 0.078   (106,672 km)
+   memphis       A 0.068   B 0.061   (83,879 km)
+   ann arbor     A 0.836   B 0.343   (161,842 km)
+
+===== 3. WITHOUT REUSED SPEEDS =====
+   54 files, 4,855 hours, speed known 91.5%, moving seconds within 30 m of a road 96.2%
+   seconds that reuse the speed reading of the second before 9.9%; rows dropped more than a day after the trip start 0
+   384 cars, 32,540 trips, 161,842 km, harsh brakes A 129,188 and B 54,030
+   brake_A: 129,188 instead of 135,284 (-4.5%)
+   brake_B: 54,030 instead of 55,587 (-2.8%)
+   distance: +0.00%
+   --- definition A
+   V1  score repeats on other roads and trips: 0.73 [0.67, 0.78] (335 cars); brakes per km repeats 0.65
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +25.0% [+20.6, +29.5]
+   V3  usual roads: error with the reference from other cities is +4.6% [+2.6, +6.7] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -176.8%; score x roads against the usual way, new roads +29.9% [+23.9, +35.4]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.68 (1,064 roads, 5.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.83 (1,064 roads, 15.3 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.90 (1,064 roads, 50.9 brakes per road and group)
+   --- definition B
+   V1  score repeats on other roads and trips: 0.63 [0.57, 0.68] (335 cars); brakes per km repeats 0.56
+   V2  usual roads: error of score x roads (reference from other cities) lower than the usual way by +11.7% [+8.2, +15.4]
+   V3  usual roads: error with the reference from other cities is +3.6% [+1.9, +5.4] against the local reference
+       no pass mark: score x later km against the usual way, usual roads -113.1%; score x roads against the usual way, new roads +17.7% [+11.6, +23.7]
+       no pass mark: the same ROAD under other cars, 10% of trips: repeats 0.56 (1,064 roads, 2.1 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 30% of trips: repeats 0.76 (1,064 roads, 6.4 brakes per road and group)
+       no pass mark: the same ROAD under other cars, 100% of trips: repeats 0.87 (1,064 roads, 21.4 brakes per road and group)
+
+===== READING RULE =====
+   V1 meets the registered pass mark (A, B): [True, True]
+   V2 meets the registered pass mark (A, B): [True, True]
+   V3 meets the registered pass mark (A, B): [True, True]
+   ROBUST
+finished 2026-12-25 15:06:26 +0300

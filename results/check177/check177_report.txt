@@ -1,0 +1,73 @@
+CHECK 177 - road-only convergence (exploratory, development data only)
+
+===== philadelphia brake_A =====
+1) FITS
+   psi_paper   objective     24407.70 | max gradient      8.89 | iterations   4000 | success False | sd 0.770 | 0.7 min | STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+   road_paper  objective     29006.18 | max gradient     3e+03 | iterations   4000 | success False | sd 0.259 | 0.6 min | STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+   psi_tight   objective     24406.43 | max gradient    0.0155 | iterations   9270 | success True | sd 0.778 | 2.0 min | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+   road_tight  objective     26003.25 | max gradient    0.0146 | iterations   6662 | success True | sd 0.801 | 1.4 min | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+   correlation road_paper vs road_tight 0.6255; psi_paper vs psi_tight 0.9994; psi_tight vs road_tight 0.9850
+2) TOP DECILE (segments with at least 0.5 km)
+   raw -> psi_paper: 43.7% leave the top decile; Spearman 0.572
+   raw -> psi_tight: 44.0% leave the top decile; Spearman 0.571
+   raw -> road_tight: 41.2% leave the top decile; Spearman 0.588
+   road_tight -> psi_tight: 16.1% leave the top decile; Spearman 0.978
+3) DEVELOPMENT CRASHES 2016-2019: 10,487 segments, 14,046 crashes
+   out-of-sample log-likelihood gain in spatial cross-validation (mean of 5 fold splits, sd)
+   over C0 | OSM model (M1)      +374.6 (sd 9.9)
+   over C0 | raw                   -4.3 (sd 2.6)
+   over C0 | road_paper           +19.6 (sd 1.7)
+   over C0 | road_tight          +261.8 (sd 5.6)
+   over C0 | psi_paper           +265.7 (sd 5.1)
+   over C0 | psi_tight           +267.7 (sd 5.1)
+   over C0 | prior_psi_tight     +349.6 (sd 6.5)
+   over C0 | prior_road_tight    +362.2 (sd 6.6)
+   over C0 | psi_paper minus road_paper: +246.0 (sd 3.4)
+   over C0 | psi_tight minus road_tight: +5.9 (sd 1.5)
+   over C0 | psi_tight minus prior_psi_tight: -81.9 (sd 9.1)
+   over C1 | raw                   -0.0 (sd 1.5)
+   over C1 | road_paper            -0.0 (sd 0.6)
+   over C1 | road_tight            +3.3 (sd 2.5)
+   over C1 | psi_paper             +4.6 (sd 2.9)
+   over C1 | psi_tight             +5.2 (sd 2.9)
+   over C1 | prior_psi_tight      +22.2 (sd 1.4)
+   over C1 | prior_road_tight     +22.3 (sd 1.4)
+   over C1 | psi_paper minus road_paper: +4.7 (sd 2.4)
+   over C1 | psi_tight minus road_tight: +2.0 (sd 1.0)
+   over C1 | psi_tight minus prior_psi_tight: -17.0 (sd 3.6)
+
+===== philadelphia brake_B =====
+1) FITS
+   psi_paper   objective     22268.75 | max gradient      11.4 | iterations   4000 | success False | sd 0.803 | 0.6 min | STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+   road_paper  objective     25800.14 | max gradient  1.13e+03 | iterations   4000 | success False | sd 0.246 | 0.6 min | STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+   psi_tight   objective     22266.69 | max gradient   0.00659 | iterations  10038 | success True | sd 0.802 | 1.9 min | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+   road_tight  objective     23261.41 | max gradient    0.0792 | iterations   7639 | success True | sd 0.823 | 1.5 min | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+   correlation road_paper vs road_tight 0.6190; psi_paper vs psi_tight 0.9987; psi_tight vs road_tight 0.9910
+2) TOP DECILE (segments with at least 0.5 km)
+   raw -> psi_paper: 48.4% leave the top decile; Spearman 0.553
+   raw -> psi_tight: 48.1% leave the top decile; Spearman 0.552
+   raw -> road_tight: 47.0% leave the top decile; Spearman 0.559
+   road_tight -> psi_tight: 13.7% leave the top decile; Spearman 0.984
+3) DEVELOPMENT CRASHES 2016-2019: 10,487 segments, 14,046 crashes
+   out-of-sample log-likelihood gain in spatial cross-validation (mean of 5 fold splits, sd)
+   over C0 | OSM model (M1)      +374.6 (sd 9.9)
+   over C0 | raw                   -4.4 (sd 2.1)
+   over C0 | road_paper           +18.0 (sd 1.6)
+   over C0 | road_tight          +282.9 (sd 4.8)
+   over C0 | psi_paper           +287.0 (sd 4.0)
+   over C0 | psi_tight           +287.1 (sd 4.0)
+   over C0 | prior_psi_tight     +356.9 (sd 6.2)
+   over C0 | prior_road_tight    +364.6 (sd 6.4)
+   over C0 | psi_paper minus road_paper: +269.0 (sd 2.7)
+   over C0 | psi_tight minus road_tight: +4.1 (sd 1.2)
+   over C0 | psi_tight minus prior_psi_tight: -69.8 (sd 6.3)
+   over C1 | raw                   +1.2 (sd 1.3)
+   over C1 | road_paper            -1.2 (sd 0.7)
+   over C1 | road_tight            +2.4 (sd 1.8)
+   over C1 | psi_paper             +3.3 (sd 1.8)
+   over C1 | psi_tight             +3.7 (sd 1.8)
+   over C1 | prior_psi_tight      +22.2 (sd 1.4)
+   over C1 | prior_road_tight     +22.2 (sd 1.4)
+   over C1 | psi_paper minus road_paper: +4.5 (sd 1.8)
+   over C1 | psi_tight minus road_tight: +1.3 (sd 0.7)
+   over C1 | psi_tight minus prior_psi_tight: -18.5 (sd 2.1)

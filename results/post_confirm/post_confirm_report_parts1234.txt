@@ -1,0 +1,91 @@
+AFTER THE CONFIRMATORY TEST (2026-12-25 12:12:07 +0300). Nothing here changes the registered result.
+confirmatory_report.txt sha256 eaf1fc7fc15cfc7979441a38520f368d1068675215f60bd1906b48ee7ed22d30
+
+===== PART 1: IDENTICAL ROWS IN THE ATLANTA FILE (counted, not removed) =====
+   1,074,688 rows, compared on 20 columns (all except OBJECTID)
+   rows that repeat an earlier row: 64,518 (6.00%), in 32,668 groups; largest group 136
+   These may be repeated records or different crashes at one place in one year; the file has no crash date to tell.
+
+===== PART 2: CORRECTION OF H4a, Philadelphia crashes 2020-2022 =====
+   --- definition A (psi_2c converged True; road_only converged True)
+   published on 23 December 2026, road-only NOT converged: psi minus road-only +190.4 [+131.4, +255.0]
+   CORRECTED, same segments as published (10,487 segments, 8,140 crashes)
+      H4a psi minus road-only -6.8 [-22.2, +8.8] | psi minus raw rate +199.0 [+134.7, +262.1]
+      H4b braking on top of road features -0.3 [-8.6, +7.6] | H4c share of the crash-trained gain +0.60 [+0.49, +0.72]
+   CORRECTED, without freeways and ramps (9,834 segments, 7,915 crashes)
+      H4a psi minus road-only -4.8 [-20.0, +10.3] | psi minus raw rate +199.0 [+137.3, +262.4]
+      H4b braking on top of road features +1.8 [-3.9, +8.0] | H4c share of the crash-trained gain +0.61 [+0.50, +0.73]
+   --- definition B (psi_2c converged True; road_only converged True)
+   published on 23 December 2026, road-only NOT converged: psi minus road-only +218.0 [+151.2, +288.7]
+   CORRECTED, same segments as published (10,487 segments, 8,140 crashes)
+      H4a psi minus road-only -3.5 [-14.8, +8.2] | psi minus raw rate +221.0 [+155.4, +294.2]
+      H4b braking on top of road features +0.7 [-5.3, +6.7] | H4c share of the crash-trained gain +0.67 [+0.57, +0.77]
+   CORRECTED, without freeways and ramps (9,834 segments, 7,915 crashes)
+      H4a psi minus road-only -3.2 [-14.3, +8.9] | psi minus raw rate +215.0 [+149.7, +284.7]
+      H4b braking on top of road features +1.4 [-2.5, +5.3] | H4c share of the crash-trained gain +0.66 [+0.57, +0.77]
+
+   philadelphia: 9,834 test segments, 6,837 crashes, 100 drivers (registered run: 9,834 / 6,837 and 77,651 / 481,540)
+
+   atlanta: 77,651 test segments, 481,540 crashes, 100 drivers (registered run: 9,834 / 6,837 and 77,651 / 481,540)
+
+===== PART 3, EXPLORATORY: HOW MANY DRIVERS ARE NEEDED? =====
+
+   PHILADELPHIA: % of crashes on the top 10% of road length, mean (lowest to highest of 20 random groups of drivers)
+   signals per km (no drivers): 25.6
+   definition A   drivers |      braking map       |  braking as teacher    | driven segments | harsh brakes
+                       10 |  20.6 (17.6 to 21.5) |  19.2 (14.7 to 24.1) |          14,411 |          957
+                       25 |  18.9 (14.6 to 21.2) |  19.9 (15.7 to 22.9) |          29,223 |        2,348
+                       50 |  13.7 ( 9.4 to 18.9) |  20.1 (18.6 to 22.0) |          47,604 |        4,816
+                       75 |  11.0 (10.0 to 13.7) |  20.8 (20.0 to 22.0) |          59,767 |        7,415
+                      100 |  11.5 (11.5 to 11.5) |  20.7 (20.7 to 20.7) |          69,480 |        9,858
+   definition B   drivers |      braking map       |  braking as teacher    | driven segments | harsh brakes
+                       10 |  20.8 (17.7 to 21.5) |  19.6 (15.3 to 23.1) |          14,411 |          836
+                       25 |  19.3 (15.6 to 21.3) |  20.4 (16.7 to 23.7) |          29,223 |        2,064
+                       50 |  15.0 (10.1 to 19.6) |  20.7 (18.9 to 22.3) |          47,604 |        4,200
+                       75 |  10.5 ( 9.2 to 15.0) |  21.1 (20.1 to 22.1) |          59,767 |        6,421
+                      100 |  11.0 (11.0 to 11.0) |  21.1 (21.1 to 21.1) |          69,480 |        8,548
+
+   ATLANTA: % of crashes on the top 10% of road length, mean (lowest to highest of 20 random groups of drivers)
+   signals per km (no drivers): 41.6
+   definition A   drivers |      braking map       |  braking as teacher    | driven segments | harsh brakes
+                       10 |  27.7 (26.8 to 28.7) |  32.4 (21.5 to 40.9) |          15,736 |          860
+                       25 |  25.9 (24.9 to 27.2) |  37.0 (31.3 to 40.0) |          33,444 |        2,167
+                       50 |  22.3 (21.2 to 23.9) |  37.0 (33.4 to 38.6) |          56,954 |        4,422
+                       75 |  19.4 (18.7 to 20.9) |  37.1 (35.3 to 38.9) |          73,270 |        6,454
+                      100 |  16.3 (16.3 to 16.3) |  37.2 (37.2 to 37.2) |          86,407 |        8,593
+   definition B   drivers |      braking map       |  braking as teacher    | driven segments | harsh brakes
+                       10 |  27.9 (26.8 to 28.7) |  33.4 (25.6 to 42.4) |          15,736 |          810
+                       25 |  26.1 (25.1 to 27.3) |  38.2 (31.6 to 41.0) |          33,444 |        2,041
+                       50 |  22.9 (21.8 to 24.4) |  38.2 (35.3 to 40.2) |          56,954 |        4,155
+                       75 |  20.3 (19.6 to 21.7) |  38.3 (36.5 to 40.2) |          73,270 |        6,059
+                      100 |  17.6 (17.6 to 17.6) |  38.2 (38.2 to 38.2) |          86,407 |        8,071
+   Groups of 75 overlap heavily, so their range looks narrower than it would for new drivers. Nothing is extrapolated beyond 100.
+
+===== PART 4, EXPLORATORY: WHAT DOES BRAKING ADD TO SIGNALS? =====
+
+   PHILADELPHIA: % of crashes on the top 10% of road length; rule minus signals [95% interval]
+   signals per km                                25.6
+   A  teacher                                    20.7    -5.0 [-7.7, -2.3]
+   A  teacher that never sees signals            18.1    -7.5 [-11.0, -4.1]
+   A  signals + weights, same city               25.0    -0.6 [-3.3, +1.7]
+   A  signals + weights, other city              25.3    -0.4 [-2.9, +2.6]
+   B  teacher                                    21.1    -4.5 [-7.2, -1.9]
+   B  teacher that never sees signals            18.8    -6.8 [-10.2, -3.6]
+   B  signals + weights, same city               24.8    -0.9 [-3.0, +1.7]
+   B  signals + weights, other city              25.8    +0.2 [-2.3, +3.1]
+
+   ATLANTA: % of crashes on the top 10% of road length; rule minus signals [95% interval]
+   signals per km                                41.6
+   A  teacher                                    37.2    -4.4 [-5.5, -3.2]
+   A  teacher that never sees signals            32.3    -9.3 [-10.7, -7.8]
+   A  signals + weights, same city               41.9    +0.3 [-0.2, +0.8]
+   A  signals + weights, other city              41.4    -0.2 [-0.7, +0.3]
+   B  teacher                                    38.2    -3.4 [-4.4, -2.2]
+   B  teacher that never sees signals            33.4    -8.2 [-9.6, -6.7]
+   B  signals + weights, same city               42.1    +0.5 [+0.0, +0.9]
+   B  signals + weights, other city              41.5    -0.1 [-0.5, +0.4]
+
+   READING RULE 4b (Philadelphia A, B, Atlanta A, B): [False, False, False, True] -> not worth a new test in this form
+
+confirmatory_report.txt unchanged: True
+finished 2026-12-25 12:22:24 +0300 (10 min)

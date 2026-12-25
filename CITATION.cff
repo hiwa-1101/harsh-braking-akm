@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
-title: "Two-Way Decomposition of Smartphone Harsh-Braking Risk: code and preregistration records"
+title: "Drivers First, Roads Only with Dense Data: code, registered plans, and reports"
 authors:
   - family-names: "Hassanzadeh"
     given-names: "Hiwa"
@@ -14,7 +14,7 @@ license: MIT
 repository-code: "https://github.com/hiwa-1101/harsh-braking-akm"
 preferred-citation:
   type: article
-  title: "Two-Way Decomposition of Smartphone Harsh-Braking Risk: A Preregistered Evaluation of Driver-Adjusted Road Effects as a Crash-Free Surrogate"
+  title: "Drivers First, Roads Only with Dense Data: What Harsh Braking from a Small Fleet Can Tell"
   authors:
     - family-names: "Hassanzadeh"
       given-names: "Hiwa"
@@ -24,5 +24,5 @@ preferred-citation:
       given-names: "Sadoon"
       affiliation: "Department of Computer Engineering and IT, University of Kurdistan, Sanandaj, Iran"
       email: "s.azizi@uok.ac.ir"
-  journal: "Accident Analysis & Prevention (submitted)"
+  journal: "Manuscript in preparation"
   year: 2026

@@ -1,0 +1,54 @@
+CHECK 201 - where does the gain come from? (exploratory, no crash data; the last check of the driver part)
+
+===== definition A, later driving on HABITUAL roads =====
+   philadelphia  P1 raw   86% | P2 roads   26% | P3 adjusted score   61% | P4 both   91% of the km-only error explained
+                 the driver's road mix repeats 0.89 | raw rate repeats 0.92 | adjusted score repeats 0.91 | raw rate follows the road mix 0.44 | raw top 10% not in the adjusted top 10%: 36%
+   atlanta       P1 raw   85% | P2 roads   22% | P3 adjusted score   53% | P4 both   88% of the km-only error explained
+                 the driver's road mix repeats 0.93 | raw rate repeats 0.92 | adjusted score repeats 0.91 | raw rate follows the road mix 0.39 | raw top 10% not in the adjusted top 10%: 61%
+   memphis       P1 raw   80% | P2 roads    7% | P3 adjusted score   59% | P4 both   88% of the km-only error explained
+                 the driver's road mix repeats 0.88 | raw rate repeats 0.88 | adjusted score repeats 0.92 | raw rate follows the road mix 0.28 | raw top 10% not in the adjusted top 10%: 31%
+   ALL THREE CITIES (280 drivers), error against the insurer's prediction P1
+      P2 later roads only               gain -401.8% [-507.2, -310.1]
+      P3 adjusted score x km            gain -167.9% [-218.8, -128.1]
+      P4 adjusted score x later roads   gain +32.8% [+27.9, +37.6]
+
+===== definition A, later driving on NEW roads =====
+   philadelphia  P1 raw   63% | P2 roads   28% | P3 adjusted score   48% | P4 both   79% of the km-only error explained
+                 the driver's road mix repeats 0.72 | raw rate repeats 0.79 | adjusted score repeats 0.80 | raw rate follows the road mix 0.44 | raw top 10% not in the adjusted top 10%: 37%
+   atlanta       P1 raw   57% | P2 roads   24% | P3 adjusted score   37% | P4 both   73% of the km-only error explained
+                 the driver's road mix repeats 0.78 | raw rate repeats 0.78 | adjusted score repeats 0.80 | raw rate follows the road mix 0.40 | raw top 10% not in the adjusted top 10%: 52%
+   memphis       P1 raw   50% | P2 roads   10% | P3 adjusted score   40% | P4 both   70% of the km-only error explained
+                 the driver's road mix repeats 0.69 | raw rate repeats 0.73 | adjusted score repeats 0.80 | raw rate follows the road mix 0.30 | raw top 10% not in the adjusted top 10%: 38%
+   ALL THREE CITIES (280 drivers), error against the insurer's prediction P1
+      P2 later roads only               gain -83.4% [-115.5, -53.6]
+      P3 adjusted score x km            gain -36.5% [-48.2, -25.1]
+      P4 adjusted score x later roads   gain +40.4% [+36.0, +44.1]
+
+===== definition B, later driving on HABITUAL roads =====
+   philadelphia  P1 raw   83% | P2 roads   36% | P3 adjusted score   53% | P4 both   89% of the km-only error explained
+                 the driver's road mix repeats 0.89 | raw rate repeats 0.90 | adjusted score repeats 0.88 | raw rate follows the road mix 0.49 | raw top 10% not in the adjusted top 10%: 43%
+   atlanta       P1 raw   83% | P2 roads   22% | P3 adjusted score   47% | P4 both   87% of the km-only error explained
+                 the driver's road mix repeats 0.93 | raw rate repeats 0.90 | adjusted score repeats 0.91 | raw rate follows the road mix 0.40 | raw top 10% not in the adjusted top 10%: 52%
+   memphis       P1 raw   76% | P2 roads   13% | P3 adjusted score   53% | P4 both   85% of the km-only error explained
+                 the driver's road mix repeats 0.88 | raw rate repeats 0.88 | adjusted score repeats 0.92 | raw rate follows the road mix 0.31 | raw top 10% not in the adjusted top 10%: 48%
+   ALL THREE CITIES (280 drivers), error against the insurer's prediction P1
+      P2 later roads only               gain -307.8% [-384.5, -240.8]
+      P3 adjusted score x km            gain -170.5% [-224.3, -126.8]
+      P4 adjusted score x later roads   gain +31.7% [+27.2, +36.2]
+
+===== definition B, later driving on NEW roads =====
+   philadelphia  P1 raw   56% | P2 roads   36% | P3 adjusted score   39% | P4 both   75% of the km-only error explained
+                 the driver's road mix repeats 0.71 | raw rate repeats 0.74 | adjusted score repeats 0.75 | raw rate follows the road mix 0.49 | raw top 10% not in the adjusted top 10%: 43%
+   atlanta       P1 raw   53% | P2 roads   24% | P3 adjusted score   31% | P4 both   71% of the km-only error explained
+                 the driver's road mix repeats 0.77 | raw rate repeats 0.75 | adjusted score repeats 0.79 | raw rate follows the road mix 0.40 | raw top 10% not in the adjusted top 10%: 50%
+   memphis       P1 raw   43% | P2 roads   16% | P3 adjusted score   31% | P4 both   64% of the km-only error explained
+                 the driver's road mix repeats 0.68 | raw rate repeats 0.70 | adjusted score repeats 0.78 | raw rate follows the road mix 0.33 | raw top 10% not in the adjusted top 10%: 48%
+   ALL THREE CITIES (280 drivers), error against the insurer's prediction P1
+      P2 later roads only               gain -52.1% [-73.3, -31.6]
+      P3 adjusted score x km            gain -37.0% [-49.7, -24.8]
+      P4 adjusted score x later roads   gain +39.9% [+36.0, +44.0]
+
+READING RULES (definition A, definition B)
+   S1 the full correction helps in real life: [True, True] -> HOLDS
+   S2 the cleaner score alone helps: [False, False] -> DOES NOT HOLD
+finished in 1 min
